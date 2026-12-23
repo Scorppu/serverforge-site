@@ -8,7 +8,7 @@
       name="description"
       content="ServerForge is a Windows-first Tauri desktop app for creating and managing local Minecraft server instances. Version 0.1.0. Early software. No public installer."
     />
-    <meta name="theme-color" content="#121314" />
+    <meta name="theme-color" content="#09090b" />
     <link rel="icon" href="/favicon.png" type="image/png" />
     <script>
       (function () {
@@ -68,8 +68,8 @@
         display: flex !important;
         align-items: center;
         box-sizing: border-box;
-        background: #121314;
-        color: #efefef;
+        background: #09090b;
+        color: #f4f4f5;
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
       }
       .welcome-inner { width: min(1120px, calc(100% - 2.5rem)); margin-inline: auto; }
@@ -86,20 +86,20 @@
         white-space: normal;
       }
       .welcome-prompt, .welcome-text { white-space: pre-wrap; }
-      .welcome-prompt { color: #73c991; }
+      .welcome-prompt { color: #3ecf8e; }
       .welcome-caret {
         position: absolute;
         width: 0.52ch;
         height: 0.82em;
-        background: #efefef;
+        background: #f4f4f5;
         visibility: hidden;
       }
       .welcome-line.is-active .welcome-caret { visibility: visible; }
-      .welcome-hint { margin-top: 1.75rem; color: #8c8c8c; font-size: 0.75rem; }
+      .welcome-hint { margin-top: 1.75rem; color: #71717a; font-size: 0.75rem; }
     </style>
   </head>
   <body>
-    <div class="welcome textured" hidden aria-hidden="true">
+    <div class="welcome" hidden aria-hidden="true">
       <div class="welcome-inner">
         <div class="welcome-block">
           <div class="welcome-ghost">
@@ -133,7 +133,7 @@
       <symbol id="i-terminal" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 9l3 3-3 3M13 15h4"/></symbol>
       <symbol id="i-users" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 7a3 3 0 1 0 0.01 0M16 8a2.5 2.5 0 1 0 0.01 0M3 19v-1a4 4 0 0 1 4-4h2a4 4 0 0 1 4 4v1M15 14.2a3.5 3.5 0 0 1 3 2.3V19"/></symbol>
       <symbol id="i-palette" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 4a8 8 0 1 0 0 16h1.2a1.8 1.8 0 0 0 0-3.6H12a2 2 0 0 1 0-4h.2A8 8 0 0 0 12 4z"/><path fill="currentColor" d="M7.2 10h1.5v1.5H7.2zM10.2 7.2h1.5V8.7h-1.5zM14.2 7.2h1.5V8.7h-1.5z"/></symbol>
-      <symbol id="i-sliders" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/><circle cx="8" cy="7" r="2" fill="#121314" stroke="currentColor" stroke-width="2"/><circle cx="15" cy="12" r="2" fill="#121314" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="17" r="2" fill="#121314" stroke="currentColor" stroke-width="2"/></symbol>
+      <symbol id="i-sliders" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/><circle cx="8" cy="7" r="2" fill="#09090b" stroke="currentColor" stroke-width="2"/><circle cx="15" cy="12" r="2" fill="#09090b" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="17" r="2" fill="#09090b" stroke="currentColor" stroke-width="2"/></symbol>
       <symbol id="i-pencil" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 20h4L19 9l-4-4L4 16v4zM13 7l4 4"/></symbol>
       <symbol id="i-upload" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 16V5M8 9l4-4 4 4M5 19h14"/></symbol>
       <symbol id="i-package" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3 20 7.5v9L12 21l-8-4.5v-9L12 3zM12 12l8-4.5M12 12v9M12 12 4 7.5"/></symbol>
@@ -142,6 +142,8 @@
       <symbol id="i-minus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 12h12"/></symbol>
       <symbol id="i-square" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
       <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M7 7l10 10M17 7 7 17"/></symbol>
+      <symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M7 7l10 10"/></symbol>
+      <symbol id="i-id" viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="9" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M13 11h5M13 14h4"/></symbol>
     </svg>
     <a class="skip" href="#content">Skip to content</a>
 
@@ -153,6 +155,7 @@
             ServerForge
           </a>
           <div class="header-tools">
+            <a class="header-link" href="/guides/port-forwarding">Port forwarding</a>
             <p class="version-tag">v0.1.0 · Windows-first</p>
             <button
               type="button"
@@ -191,7 +194,7 @@
     </div>
 
     <main id="content">
-      <section class="hero textured" aria-labelledby="hero-title">
+      <section class="hero" aria-labelledby="hero-title">
         <div class="container hero-grid">
           <div class="hero-copy">
             <p class="eyebrow">Local Minecraft servers</p>
@@ -234,47 +237,72 @@
                     <div class="chrome-brand"><img class="chrome-logo" src="/app-icon-foreground.png" alt="" width="446" height="199" /><span>ServerForge</span></div>
                     <div class="chrome-win"><span><svg class="ico"><use href="#i-minus"/></svg></span><span><svg class="ico"><use href="#i-square"/></svg></span><span><svg class="ico"><use href="#i-x"/></svg></span></div>
                   </div>
-                  <div class="lib">
-                    <div class="lib-head">
-                      <div class="lib-heading"><strong>My Instances</strong><span>3 servers</span></div>
-                      <div class="lib-actions">
-                        <span class="app-btn app-btn-secondary"><svg class="ico"><use href="#i-folder"/></svg>Import Existing</span>
-                        <span class="app-btn app-btn-primary"><svg class="ico"><use href="#i-plus"/></svg>New Instance</span>
+                  <div class="shell">
+                    <aside class="side">
+                      <div class="side-nav">
+                        <div class="side-item on"><svg class="ico"><use href="#i-server"/></svg><span>Library</span></div>
+                        <div class="side-item"><svg class="ico"><use href="#i-search"/></svg><span>Search Mods</span></div>
                       </div>
-                    </div>
-                    <div class="lib-grid">
-                      <div class="inst-card">
-                        <div class="inst-main">
-                          <span class="mark survival"></span>
-                          <div class="inst-copy">
-                            <p class="inst-name">survival</p>
-                            <p class="inst-meta"><span class="loader-tag fa">Fabric</span><span class="ver">1.21.4</span></p>
-                          </div>
-                          <span class="pill run"><i></i>Running</span>
-                        </div>
-                        <div class="inst-foot"><svg class="ico"><use href="#i-puzzle"/></svg><span>4 mods</span></div>
+                      <p class="side-kicker">Instances</p>
+                      <div class="side-list">
+                        <div class="side-inst"><i class="sdot run"></i><span>survival</span><span class="pill">Fabric</span></div>
+                        <div class="side-inst"><i class="sdot start"></i><span>modded</span><span class="pill">Forge</span></div>
+                        <div class="side-inst"><i class="sdot"></i><span>creative</span><span class="pill">Quilt</span></div>
                       </div>
-                      <div class="inst-card">
-                        <div class="inst-main">
-                          <span class="mark modded"></span>
-                          <div class="inst-copy">
-                            <p class="inst-name">modded</p>
-                            <p class="inst-meta"><span class="loader-tag fo">Forge</span><span class="ver">1.20.1</span></p>
-                          </div>
-                          <span class="pill start"><i></i>Starting</span>
-                        </div>
-                        <div class="inst-foot"><svg class="ico"><use href="#i-puzzle"/></svg><span>18 mods</span></div>
+                      <div class="side-foot">
+                        <div class="side-new"><svg class="ico"><use href="#i-plus"/></svg>New Instance</div>
+                        <div class="side-settings"><svg class="ico"><use href="#i-settings"/></svg>Settings</div>
                       </div>
-                      <div class="inst-card">
-                        <div class="inst-main">
-                          <span class="mark creative"></span>
-                          <div class="inst-copy">
-                            <p class="inst-name">creative</p>
-                            <p class="inst-meta"><span class="loader-tag qu">Quilt</span><span class="ver">1.21.1</span></p>
+                    </aside>
+                    <div class="main-pane">
+                      <div class="lib">
+                        <div class="lib-head">
+                          <div class="lib-heading"><strong>My Instances</strong><span>3 servers</span></div>
+                          <div class="lib-actions">
+                            <span class="app-btn app-btn-secondary"><svg class="ico"><use href="#i-folder"/></svg>Import Existing</span>
+                            <span class="app-btn app-btn-primary"><svg class="ico"><use href="#i-plus"/></svg>New Instance</span>
                           </div>
-                          <span class="pill stop"><i></i>Stopped</span>
                         </div>
-                        <div class="inst-foot"><svg class="ico"><use href="#i-puzzle"/></svg><span>0 mods</span></div>
+                        <div class="lib-filters">
+                          <div class="search"><svg class="ico"><use href="#i-search"/></svg><span>Search instances</span></div>
+                          <div class="app-select"><span>All loaders</span><svg class="ico"><use href="#i-chevron"/></svg></div>
+                          <div class="app-select"><span>All statuses</span><svg class="ico"><use href="#i-chevron"/></svg></div>
+                        </div>
+                        <div class="lib-grid">
+                          <div class="inst-card">
+                            <div class="inst-main">
+                              <span class="mark survival"></span>
+                              <div class="inst-copy">
+                                <p class="inst-name">survival</p>
+                                <p class="inst-meta"><span class="pill">Fabric</span><span class="ver">1.21.4</span></p>
+                              </div>
+                              <span class="pill run"><i></i>Running</span>
+                            </div>
+                            <div class="inst-foot"><svg class="ico"><use href="#i-puzzle"/></svg><span>4 mods</span></div>
+                          </div>
+                          <div class="inst-card">
+                            <div class="inst-main">
+                              <span class="mark modded"></span>
+                              <div class="inst-copy">
+                                <p class="inst-name">modded</p>
+                                <p class="inst-meta"><span class="pill">Forge</span><span class="ver">1.20.1</span></p>
+                              </div>
+                              <span class="pill start"><i></i>Starting</span>
+                            </div>
+                            <div class="inst-foot"><svg class="ico"><use href="#i-puzzle"/></svg><span>18 mods</span></div>
+                          </div>
+                          <div class="inst-card">
+                            <div class="inst-main">
+                              <span class="mark creative"></span>
+                              <div class="inst-copy">
+                                <p class="inst-name">creative</p>
+                                <p class="inst-meta"><span class="pill">Quilt</span><span class="ver">1.21.1</span></p>
+                              </div>
+                              <span class="pill stop"><i></i>Stopped</span>
+                            </div>
+                            <div class="inst-foot"><svg class="ico"><use href="#i-puzzle"/></svg><span>0 mods</span></div>
+                          </div>
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -355,56 +383,65 @@
                       <div class="side-item on"><svg class="ico"><use href="#i-server"/></svg><span>Library</span></div>
                       <div class="side-item"><svg class="ico"><use href="#i-search"/></svg><span>Search Mods</span></div>
                     </div>
+                    <p class="side-kicker">Instances</p>
                     <div class="side-list">
-                      <div class="side-inst"><i class="sdot run"></i><span>survival</span><b class="abbr fa">FA</b></div>
-                      <div class="side-inst"><i class="sdot start"></i><span>modded</span><b class="abbr fo">FO</b></div>
-                      <div class="side-inst"><i class="sdot"></i><span>creative</span><b class="abbr qu">QU</b></div>
+                      <div class="side-inst"><i class="sdot run"></i><span>survival</span><span class="pill">Fabric</span></div>
+                      <div class="side-inst"><i class="sdot start"></i><span>modded</span><span class="pill">Forge</span></div>
+                      <div class="side-inst"><i class="sdot"></i><span>creative</span><span class="pill">Quilt</span></div>
                     </div>
                     <div class="side-foot">
-                      <div class="side-item"><svg class="ico"><use href="#i-settings"/></svg><span>Settings</span></div>
+                      <div class="side-new"><svg class="ico"><use href="#i-plus"/></svg>New Instance</div>
+                      <div class="side-settings"><svg class="ico"><use href="#i-settings"/></svg>Settings</div>
                     </div>
                   </aside>
-                  <div class="lib">
-                    <div class="lib-head">
-                      <div class="lib-heading"><strong>My Instances</strong><span>3 servers</span></div>
-                      <div class="lib-actions">
-                        <span class="app-btn app-btn-secondary"><svg class="ico"><use href="#i-folder"/></svg>Import Existing</span>
-                        <span class="app-btn app-btn-primary"><svg class="ico"><use href="#i-plus"/></svg>New Instance</span>
-                      </div>
-                    </div>
-                    <div class="lib-grid">
-                      <div class="inst-card">
-                        <div class="inst-main">
-                          <span class="mark survival"></span>
-                          <div class="inst-copy">
-                            <p class="inst-name">survival</p>
-                            <p class="inst-meta"><span class="loader-tag fa">Fabric</span><span class="ver">1.21.4</span></p>
-                          </div>
-                          <span class="pill run"><i></i>Running</span>
+                  <div class="main-pane">
+                    <div class="lib">
+                      <div class="lib-head">
+                        <div class="lib-heading"><strong>My Instances</strong><span>3 servers</span></div>
+                        <div class="lib-actions">
+                          <span class="app-btn app-btn-secondary"><svg class="ico"><use href="#i-folder"/></svg>Import Existing</span>
+                          <span class="app-btn app-btn-primary"><svg class="ico"><use href="#i-plus"/></svg>New Instance</span>
                         </div>
-                        <div class="inst-foot"><svg class="ico"><use href="#i-puzzle"/></svg><span>4 mods</span></div>
                       </div>
-                      <div class="inst-card">
-                        <div class="inst-main">
-                          <span class="mark modded"></span>
-                          <div class="inst-copy">
-                            <p class="inst-name">modded</p>
-                            <p class="inst-meta"><span class="loader-tag fo">Forge</span><span class="ver">1.20.1</span></p>
-                          </div>
-                          <span class="pill start"><i></i>Starting</span>
-                        </div>
-                        <div class="inst-foot"><svg class="ico"><use href="#i-puzzle"/></svg><span>18 mods</span></div>
+                      <div class="lib-filters">
+                        <div class="search"><svg class="ico"><use href="#i-search"/></svg><span>Search instances</span></div>
+                        <div class="app-select"><span>All loaders</span><svg class="ico"><use href="#i-chevron"/></svg></div>
+                        <div class="app-select"><span>All statuses</span><svg class="ico"><use href="#i-chevron"/></svg></div>
                       </div>
-                      <div class="inst-card">
-                        <div class="inst-main">
-                          <span class="mark creative"></span>
-                          <div class="inst-copy">
-                            <p class="inst-name">creative</p>
-                            <p class="inst-meta"><span class="loader-tag qu">Quilt</span><span class="ver">1.21.1</span></p>
+                      <div class="lib-grid">
+                        <div class="inst-card">
+                          <div class="inst-main">
+                            <span class="mark survival"></span>
+                            <div class="inst-copy">
+                              <p class="inst-name">survival</p>
+                              <p class="inst-meta"><span class="pill">Fabric</span><span class="ver">1.21.4</span></p>
+                            </div>
+                            <span class="pill run"><i></i>Running</span>
                           </div>
-                          <span class="pill stop"><i></i>Stopped</span>
+                          <div class="inst-foot"><svg class="ico"><use href="#i-puzzle"/></svg><span>4 mods</span></div>
                         </div>
-                        <div class="inst-foot"><svg class="ico"><use href="#i-puzzle"/></svg><span>0 mods</span></div>
+                        <div class="inst-card">
+                          <div class="inst-main">
+                            <span class="mark modded"></span>
+                            <div class="inst-copy">
+                              <p class="inst-name">modded</p>
+                              <p class="inst-meta"><span class="pill">Forge</span><span class="ver">1.20.1</span></p>
+                            </div>
+                            <span class="pill start"><i></i>Starting</span>
+                          </div>
+                          <div class="inst-foot"><svg class="ico"><use href="#i-puzzle"/></svg><span>18 mods</span></div>
+                        </div>
+                        <div class="inst-card">
+                          <div class="inst-main">
+                            <span class="mark creative"></span>
+                            <div class="inst-copy">
+                              <p class="inst-name">creative</p>
+                              <p class="inst-meta"><span class="pill">Quilt</span><span class="ver">1.21.1</span></p>
+                            </div>
+                            <span class="pill stop"><i></i>Stopped</span>
+                          </div>
+                          <div class="inst-foot"><svg class="ico"><use href="#i-puzzle"/></svg><span>0 mods</span></div>
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -416,7 +453,7 @@
         </div>
       </section>
 
-      <section class="story textured" id="live-console" aria-labelledby="console-title">
+      <section class="story" id="live-console" aria-labelledby="console-title">
         <div class="container story-grid">
           <div class="story-copy">
             <p class="kicker">02 / Live console</p>
@@ -439,42 +476,65 @@
                   <div class="chrome-brand"><img class="chrome-logo" src="/app-icon-foreground.png" alt="" width="446" height="199" /><span>ServerForge</span></div>
                   <div class="chrome-win"><span><svg class="ico"><use href="#i-minus"/></svg></span><span><svg class="ico"><use href="#i-square"/></svg></span><span><svg class="ico"><use href="#i-x"/></svg></span></div>
                 </div>
-                <div class="inst-top">
-                  <span class="mark head survival"></span>
-                  <div class="who">
-                    <p class="who-name">survival</p>
-                    <p class="who-meta"><span class="loader-tag fa">Fabric</span><span class="ver">1.21.4</span><span class="path">C:\Servers\survival</span></p>
-                  </div>
-                  <div class="who-actions">
-                    <span class="run-label"><i class="sdot run"></i>Running</span>
-                    <span class="app-btn app-btn-stop"><svg class="ico"><use href="#i-stop"/></svg>Stop Server</span>
-                    <span class="app-btn app-btn-secondary"><svg class="ico"><use href="#i-folder"/></svg>Open Folder</span>
-                  </div>
-                </div>
-                <div class="tabs">
-                  <span class="tab"><svg class="ico"><use href="#i-puzzle"/></svg>Mods</span>
-                  <span class="tab on"><svg class="ico"><use href="#i-terminal"/></svg>Console</span>
-                  <span class="tab"><svg class="ico"><use href="#i-users"/></svg>Players</span>
-                  <span class="tab"><svg class="ico"><use href="#i-palette"/></svg>Customize</span>
-                  <span class="tab"><svg class="ico"><use href="#i-sliders"/></svg>Settings</span>
-                </div>
-                <div class="pane">
-                  <div class="console-bar">
-                    <div class="console-left">
-                      <span class="app-btn app-btn-secondary"><svg class="ico"><use href="#i-trash"/></svg>Clear</span>
-                      <span class="check"><span class="box"></span>Auto-scroll</span>
+                <div class="shell">
+                  <aside class="side">
+                    <div class="side-nav">
+                      <div class="side-item"><svg class="ico"><use href="#i-server"/></svg><span>Library</span></div>
+                      <div class="side-item"><svg class="ico"><use href="#i-search"/></svg><span>Search Mods</span></div>
                     </div>
-                    <span class="line-count">4 lines</span>
-                  </div>
-                  <div class="log">
-                    <p>[10:15:02] [Server thread/INFO]: Starting minecraft server version 1.21.4</p>
-                    <p>[10:15:03] [Server thread/INFO]: Preparing level "world"</p>
-                    <p class="warn">[10:15:04] [Server thread/WARN]: Can't keep up! Did the system time change, or is the server overloaded?</p>
-                    <p>[10:15:05] [Server thread/INFO]: Done (2.4s)! For help, type "help"</p>
-                  </div>
-                  <div class="cmd">
-                    <div class="cmd-field">list</div>
-                    <div class="cmd-send"><svg class="ico"><use href="#i-send"/></svg></div>
+                    <p class="side-kicker">Instances</p>
+                    <div class="side-list">
+                      <div class="side-inst on"><i class="sdot run"></i><span>survival</span><span class="pill">Fabric</span></div>
+                      <div class="side-inst"><i class="sdot start"></i><span>modded</span><span class="pill">Forge</span></div>
+                      <div class="side-inst"><i class="sdot"></i><span>creative</span><span class="pill">Quilt</span></div>
+                    </div>
+                    <div class="side-foot">
+                      <div class="side-new"><svg class="ico"><use href="#i-plus"/></svg>New Instance</div>
+                      <div class="side-settings"><svg class="ico"><use href="#i-settings"/></svg>Settings</div>
+                    </div>
+                  </aside>
+                  <div class="main-pane">
+                    <div class="inst-top">
+                      <span class="mark head survival"></span>
+                      <div class="who">
+                        <p class="who-name">survival</p>
+                        <p class="who-meta"><span class="pill">Fabric</span><span class="ver">1.21.4</span><span class="path">192.168.1.20:25565</span><span class="join-link">How to let friends join</span></p>
+                      </div>
+                      <div class="who-actions">
+                        <span class="run-label"><i class="sdot run"></i>Running</span>
+                        <span class="app-btn app-btn-stop"><svg class="ico"><use href="#i-stop"/></svg>Stop Server</span>
+                        <span class="app-btn app-btn-secondary"><svg class="ico"><use href="#i-folder"/></svg>Open Folder</span>
+                      </div>
+                    </div>
+                    <div class="tabs">
+                      <div class="tablist">
+                        <span class="tab"><svg class="ico"><use href="#i-puzzle"/></svg>Mods</span>
+                        <span class="tab on"><svg class="ico"><use href="#i-terminal"/></svg>Console</span>
+                        <span class="tab"><svg class="ico"><use href="#i-users"/></svg>Players</span>
+                        <span class="tab"><svg class="ico"><use href="#i-palette"/></svg>Customize</span>
+                        <span class="tab"><svg class="ico"><use href="#i-sliders"/></svg>Settings</span>
+                      </div>
+                    </div>
+                    <div class="pane">
+                      <div class="console-bar">
+                        <div class="console-left">
+                          <span class="app-btn app-btn-secondary"><svg class="ico"><use href="#i-trash"/></svg>Clear</span>
+                          <span class="check"><span class="toggle on"><i></i></span>Auto-scroll</span>
+                        </div>
+                        <span class="line-count">5 lines</span>
+                      </div>
+                      <div class="log">
+                        <p>[10:15:02] [Server thread/INFO]: Starting minecraft server version 1.21.4</p>
+                        <p>[10:15:03] [Server thread/INFO]: Preparing level "world"</p>
+                        <p>[10:15:04] [Server thread/WARN]: Can't keep up! Did the system time change, or is the server overloaded?</p>
+                        <p class="error">[10:15:04] [Server thread/ERROR]: Example error line for the console</p>
+                        <p>[10:15:05] [Server thread/INFO]: Done (2.4s)! For help, type "help"</p>
+                      </div>
+                      <div class="cmd">
+                        <div class="cmd-field">list</div>
+                        <div class="cmd-send"><svg class="ico"><use href="#i-send"/></svg></div>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -506,78 +566,100 @@
                   <div class="chrome-brand"><img class="chrome-logo" src="/app-icon-foreground.png" alt="" width="446" height="199" /><span>ServerForge</span></div>
                   <div class="chrome-win"><span><svg class="ico"><use href="#i-minus"/></svg></span><span><svg class="ico"><use href="#i-square"/></svg></span><span><svg class="ico"><use href="#i-x"/></svg></span></div>
                 </div>
-                <div class="inst-top">
-                  <span class="mark head survival"></span>
-                  <div class="who">
-                    <p class="who-name">survival</p>
-                    <p class="who-meta"><span class="loader-tag fa">Fabric</span><span class="ver">1.21.4</span><span class="path">C:\Servers\survival</span></p>
-                  </div>
-                  <div class="who-actions">
-                    <span class="run-label"><i class="sdot run"></i>Running</span>
-                    <span class="app-btn app-btn-stop"><svg class="ico"><use href="#i-stop"/></svg>Stop Server</span>
-                    <span class="app-btn app-btn-secondary"><svg class="ico"><use href="#i-folder"/></svg>Open Folder</span>
-                  </div>
-                </div>
-                <div class="tabs">
-                  <span class="tab on"><svg class="ico"><use href="#i-puzzle"/></svg>Mods</span>
-                  <span class="tab"><svg class="ico"><use href="#i-terminal"/></svg>Console</span>
-                  <span class="tab"><svg class="ico"><use href="#i-users"/></svg>Players</span>
-                  <span class="tab"><svg class="ico"><use href="#i-palette"/></svg>Customize</span>
-                  <span class="tab"><svg class="ico"><use href="#i-sliders"/></svg>Settings</span>
-                </div>
-                <div class="pack">
-                  <div class="pack-main">
-                    <span class="pack-icon"><svg class="ico"><use href="#i-package"/></svg></span>
-                    <div>
-                      <p class="pack-name">Example Pack</p>
-                      <p class="pack-meta"><span class="by">example</span> · Modpack · 1.0.0 · 12 managed files</p>
+                <div class="shell">
+                  <aside class="side">
+                    <div class="side-nav">
+                      <div class="side-item"><svg class="ico"><use href="#i-server"/></svg><span>Library</span></div>
+                      <div class="side-item"><svg class="ico"><use href="#i-search"/></svg><span>Search Mods</span></div>
                     </div>
-                  </div>
-                  <div class="pack-actions">
-                    <span class="app-btn app-btn-secondary app-btn-xs"><svg class="ico"><use href="#i-list"/></svg>Contents</span>
-                    <span class="app-btn app-btn-secondary app-btn-xs"><svg class="ico"><use href="#i-refresh"/></svg>Update</span>
-                    <span class="app-btn app-btn-secondary app-btn-xs is-danger"><svg class="ico"><use href="#i-trash"/></svg>Remove</span>
-                  </div>
-                </div>
-                <div class="pane">
-                  <div class="mods-bar">
-                    <div class="mods-left">
-                      <span class="app-btn app-btn-primary"><svg class="ico"><use href="#i-plus"/></svg>Add Mod</span>
-                      <span class="app-btn app-btn-secondary"><svg class="ico"><use href="#i-refresh"/></svg>Check Updates</span>
+                    <p class="side-kicker">Instances</p>
+                    <div class="side-list">
+                      <div class="side-inst on"><i class="sdot run"></i><span>survival</span><span class="pill">Fabric</span></div>
+                      <div class="side-inst"><i class="sdot start"></i><span>modded</span><span class="pill">Forge</span></div>
+                      <div class="side-inst"><i class="sdot"></i><span>creative</span><span class="pill">Quilt</span></div>
                     </div>
-                    <div class="mods-right">
-                      <span class="pill-amber">1 update available</span>
-                      <span class="app-btn app-btn-primary"><svg class="ico"><use href="#i-download"/></svg>Update All Mods</span>
+                    <div class="side-foot">
+                      <div class="side-new"><svg class="ico"><use href="#i-plus"/></svg>New Instance</div>
+                      <div class="side-settings"><svg class="ico"><use href="#i-settings"/></svg>Settings</div>
                     </div>
-                  </div>
-                  <div class="mods-head"><span>Mod</span><span>Version</span><span>State</span><span>Actions</span></div>
-                  <div class="mod-list">
-                    <div class="mod">
-                      <div class="mod-copy">
-                        <span class="mod-glyph g1"></span>
-                        <div class="mod-text"><p class="mod-name">Example API</p><p class="mod-by"><span class="by">example</span></p></div>
+                  </aside>
+                  <div class="main-pane">
+                    <div class="inst-top">
+                      <span class="mark head survival"></span>
+                      <div class="who">
+                        <p class="who-name">survival</p>
+                        <p class="who-meta"><span class="pill">Fabric</span><span class="ver">1.21.4</span><span class="path">192.168.1.20:25565</span></p>
                       </div>
-                      <div class="mod-ver">0.4.2</div>
-                      <div class="mod-state"><span class="toggle on"><i></i></span></div>
-                      <div class="mod-actions"><span class="hit"><svg class="ico"><use href="#i-swap"/></svg></span><span class="hit"><svg class="ico"><use href="#i-trash"/></svg></span><span class="hit"><svg class="ico"><use href="#i-dots"/></svg></span></div>
-                    </div>
-                    <div class="mod">
-                      <div class="mod-copy">
-                        <span class="mod-glyph g2"></span>
-                        <div class="mod-text"><p class="mod-name">Example Paths</p><p class="mod-by"><span class="by">northline</span></p></div>
+                      <div class="who-actions">
+                        <span class="run-label"><i class="sdot run"></i>Running</span>
+                        <span class="app-btn app-btn-stop"><svg class="ico"><use href="#i-stop"/></svg>Stop Server</span>
+                        <span class="app-btn app-btn-secondary"><svg class="ico"><use href="#i-folder"/></svg>Open Folder</span>
                       </div>
-                      <div class="mod-ver"><span>1.2.0</span><span class="badge-up">Update</span></div>
-                      <div class="mod-state"><span class="toggle on"><i></i></span></div>
-                      <div class="mod-actions"><span class="hit up"><svg class="ico"><use href="#i-download"/></svg></span><span class="hit"><svg class="ico"><use href="#i-trash"/></svg></span><span class="hit"><svg class="ico"><use href="#i-dots"/></svg></span></div>
                     </div>
-                    <div class="mod is-off">
-                      <div class="mod-copy">
-                        <span class="mod-glyph g3"></span>
-                        <div class="mod-text"><p class="mod-name">Example Camp</p><p class="mod-by"><span class="by">fieldnote</span></p></div>
+                    <div class="tabs">
+                      <div class="tablist">
+                        <span class="tab on"><svg class="ico"><use href="#i-puzzle"/></svg>Mods</span>
+                        <span class="tab"><svg class="ico"><use href="#i-terminal"/></svg>Console</span>
+                        <span class="tab"><svg class="ico"><use href="#i-users"/></svg>Players</span>
+                        <span class="tab"><svg class="ico"><use href="#i-palette"/></svg>Customize</span>
+                        <span class="tab"><svg class="ico"><use href="#i-sliders"/></svg>Settings</span>
                       </div>
-                      <div class="mod-ver">3.0.1</div>
-                      <div class="mod-state"><span class="toggle"><i></i></span></div>
-                      <div class="mod-actions"><span class="hit"><svg class="ico"><use href="#i-swap"/></svg></span><span class="hit"><svg class="ico"><use href="#i-trash"/></svg></span><span class="hit"><svg class="ico"><use href="#i-dots"/></svg></span></div>
+                    </div>
+                    <div class="pack">
+                      <div class="pack-main">
+                        <span class="pack-icon"><svg class="ico"><use href="#i-package"/></svg></span>
+                        <div>
+                          <p class="pack-name">Example Pack</p>
+                          <p class="pack-meta">example · Modpack · 1.0.0 · 12 managed files</p>
+                        </div>
+                      </div>
+                      <div class="pack-actions">
+                        <span class="app-btn app-btn-secondary app-btn-xs"><svg class="ico"><use href="#i-list"/></svg>Contents</span>
+                        <span class="app-btn app-btn-secondary app-btn-xs"><svg class="ico"><use href="#i-refresh"/></svg>Update</span>
+                        <span class="app-btn app-btn-stop app-btn-xs"><svg class="ico"><use href="#i-trash"/></svg>Remove</span>
+                      </div>
+                    </div>
+                    <div class="pane">
+                      <div class="mods-bar">
+                        <div class="mods-left">
+                          <span class="app-btn app-btn-primary"><svg class="ico"><use href="#i-plus"/></svg>Add Mod</span>
+                          <span class="app-btn app-btn-secondary"><svg class="ico"><use href="#i-refresh"/></svg>Check Updates</span>
+                        </div>
+                        <div class="mods-right">
+                          <span class="pill">1 update available</span>
+                          <span class="app-btn app-btn-secondary"><svg class="ico"><use href="#i-download"/></svg>Update All Mods</span>
+                        </div>
+                      </div>
+                      <div class="mods-head"><span>Mod</span><span>Version</span><span>State</span><span>Actions</span></div>
+                      <div class="mod-list">
+                        <div class="mod">
+                          <div class="mod-copy">
+                            <span class="mod-glyph g1"></span>
+                            <div class="mod-text"><p class="mod-name">Example API</p><p class="mod-by">example</p></div>
+                          </div>
+                          <div class="mod-ver">0.4.2</div>
+                          <div class="mod-state"><span class="toggle on"><i></i></span></div>
+                          <div class="mod-actions"><span class="hit"><svg class="ico"><use href="#i-swap"/></svg></span><span class="hit"><svg class="ico"><use href="#i-trash"/></svg></span><span class="hit"><svg class="ico"><use href="#i-dots"/></svg></span></div>
+                        </div>
+                        <div class="mod">
+                          <div class="mod-copy">
+                            <span class="mod-glyph g2"></span>
+                            <div class="mod-text"><p class="mod-name">Example Paths</p><p class="mod-by">northline</p></div>
+                          </div>
+                          <div class="mod-ver"><span>1.2.0</span><span class="pill">Update</span></div>
+                          <div class="mod-state"><span class="toggle on"><i></i></span></div>
+                          <div class="mod-actions"><span class="hit"><svg class="ico"><use href="#i-download"/></svg></span><span class="hit"><svg class="ico"><use href="#i-trash"/></svg></span><span class="hit"><svg class="ico"><use href="#i-dots"/></svg></span></div>
+                        </div>
+                        <div class="mod is-off">
+                          <div class="mod-copy">
+                            <span class="mod-glyph g3"></span>
+                            <div class="mod-text"><p class="mod-name">Example Camp</p><p class="mod-by">fieldnote</p></div>
+                          </div>
+                          <div class="mod-ver">3.0.1</div>
+                          <div class="mod-state"><span class="toggle"><i></i></span></div>
+                          <div class="mod-actions"><span class="hit"><svg class="ico"><use href="#i-swap"/></svg></span><span class="hit"><svg class="ico"><use href="#i-trash"/></svg></span><span class="hit"><svg class="ico"><use href="#i-dots"/></svg></span></div>
+                        </div>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -588,7 +670,7 @@
         </div>
       </section>
 
-      <section class="story textured" id="players" aria-labelledby="players-title">
+      <section class="story" id="players" aria-labelledby="players-title">
         <div class="container story-grid">
           <div class="story-copy">
             <p class="kicker">04 / Players</p>
@@ -609,64 +691,96 @@
                   <div class="chrome-brand"><img class="chrome-logo" src="/app-icon-foreground.png" alt="" width="446" height="199" /><span>ServerForge</span></div>
                   <div class="chrome-win"><span><svg class="ico"><use href="#i-minus"/></svg></span><span><svg class="ico"><use href="#i-square"/></svg></span><span><svg class="ico"><use href="#i-x"/></svg></span></div>
                 </div>
-                <div class="inst-top">
-                  <span class="mark head survival"></span>
-                  <div class="who">
-                    <p class="who-name">survival</p>
-                    <p class="who-meta"><span class="loader-tag fa">Fabric</span><span class="ver">1.21.4</span><span class="path">C:\Servers\survival</span></p>
-                  </div>
-                  <div class="who-actions">
-                    <span class="run-label"><i class="sdot run"></i>Running</span>
-                    <span class="app-btn app-btn-stop"><svg class="ico"><use href="#i-stop"/></svg>Stop Server</span>
-                    <span class="app-btn app-btn-secondary"><svg class="ico"><use href="#i-folder"/></svg>Open Folder</span>
-                  </div>
-                </div>
-                <div class="tabs">
-                  <span class="tab"><svg class="ico"><use href="#i-puzzle"/></svg>Mods</span>
-                  <span class="tab"><svg class="ico"><use href="#i-terminal"/></svg>Console</span>
-                  <span class="tab on"><svg class="ico"><use href="#i-users"/></svg>Players</span>
-                  <span class="tab"><svg class="ico"><use href="#i-palette"/></svg>Customize</span>
-                  <span class="tab"><svg class="ico"><use href="#i-sliders"/></svg>Settings</span>
-                </div>
-                <div class="players">
-                  <div class="plist">
-                    <div class="plist-head">
-                      <div class="plist-title"><strong>Operators</strong><span class="count amber">2</span></div>
-                      <span class="app-btn app-btn-warn app-btn-xs"><svg class="ico"><use href="#i-plus"/></svg>Add Operator</span>
+                <div class="shell">
+                  <aside class="side">
+                    <div class="side-nav">
+                      <div class="side-item"><svg class="ico"><use href="#i-server"/></svg><span>Library</span></div>
+                      <div class="side-item"><svg class="ico"><use href="#i-search"/></svg><span>Search Mods</span></div>
                     </div>
-                    <div class="search"><svg class="ico"><use href="#i-search"/></svg><span>Search operators...</span></div>
-                    <div class="player op">
-                      <svg class="face" viewBox="0 0 8 8"><rect width="8" height="8" fill="#d7b48a"/><rect width="8" height="3" fill="#6b3e26"/><rect x="1" y="3" width="1" height="2" fill="#6b3e26"/><rect x="6" y="3" width="1" height="2" fill="#6b3e26"/><rect x="2" y="4" width="1" height="1" fill="#3a2718"/><rect x="5" y="4" width="1" height="1" fill="#3a2718"/><rect x="3" y="6" width="2" height="1" fill="#b56b58"/></svg>
-                      <div class="player-copy"><p class="player-name">Maple</p><p class="player-id">11111111-1111-4111-8111-111111111111</p><p class="player-meta">Level 2</p></div>
-                      <span class="icon-btn"><svg class="ico"><use href="#i-pencil"/></svg></span>
-                      <span class="icon-btn"><svg class="ico"><use href="#i-trash"/></svg></span>
+                    <p class="side-kicker">Instances</p>
+                    <div class="side-list">
+                      <div class="side-inst on"><i class="sdot run"></i><span>survival</span><span class="pill">Fabric</span></div>
+                      <div class="side-inst"><i class="sdot start"></i><span>modded</span><span class="pill">Forge</span></div>
+                      <div class="side-inst"><i class="sdot"></i><span>creative</span><span class="pill">Quilt</span></div>
                     </div>
-                    <div class="player op">
-                      <svg class="face" viewBox="0 0 8 8"><rect width="8" height="8" fill="#e6c7a8"/><rect width="8" height="3" fill="#2c2a33"/><rect x="1" y="3" width="1" height="2" fill="#2c2a33"/><rect x="6" y="3" width="1" height="2" fill="#2c2a33"/><rect x="2" y="4" width="1" height="1" fill="#2a2118"/><rect x="5" y="4" width="1" height="1" fill="#2a2118"/><rect x="3" y="6" width="2" height="1" fill="#c47b6a"/></svg>
-                      <div class="player-copy"><p class="player-name">River</p><p class="player-id">22222222-2222-4222-8222-222222222222</p><p class="player-meta">Level 1</p></div>
-                      <span class="icon-btn"><svg class="ico"><use href="#i-pencil"/></svg></span>
-                      <span class="icon-btn"><svg class="ico"><use href="#i-trash"/></svg></span>
+                    <div class="side-foot">
+                      <div class="side-new"><svg class="ico"><use href="#i-plus"/></svg>New Instance</div>
+                      <div class="side-settings"><svg class="ico"><use href="#i-settings"/></svg>Settings</div>
                     </div>
-                  </div>
-                  <div class="plist">
-                    <div class="plist-head">
-                      <div class="plist-title"><strong>Whitelist</strong><span class="count blue">1</span></div>
-                      <span class="app-btn app-btn-primary app-btn-xs"><svg class="ico"><use href="#i-plus"/></svg>Add Player</span>
+                  </aside>
+                  <div class="main-pane">
+                    <div class="inst-top">
+                      <span class="mark head survival"></span>
+                      <div class="who">
+                        <p class="who-name">survival</p>
+                        <p class="who-meta"><span class="pill">Fabric</span><span class="ver">1.21.4</span><span class="path">192.168.1.20:25565</span></p>
+                      </div>
+                      <div class="who-actions">
+                        <span class="run-label"><i class="sdot run"></i>Running</span>
+                        <span class="app-btn app-btn-stop"><svg class="ico"><use href="#i-stop"/></svg>Stop Server</span>
+                        <span class="app-btn app-btn-secondary"><svg class="ico"><use href="#i-folder"/></svg>Open Folder</span>
+                      </div>
                     </div>
-                    <div class="search"><svg class="ico"><use href="#i-search"/></svg><span>Search players...</span></div>
-                    <div class="player">
-                      <svg class="face" viewBox="0 0 8 8"><rect width="8" height="8" fill="#c9956c"/><rect width="8" height="3" fill="#8a5a32"/><rect x="1" y="3" width="1" height="2" fill="#8a5a32"/><rect x="6" y="3" width="1" height="2" fill="#8a5a32"/><rect x="2" y="4" width="1" height="1" fill="#3a2718"/><rect x="5" y="4" width="1" height="1" fill="#3a2718"/><rect x="3" y="6" width="2" height="1" fill="#a15c48"/></svg>
-                      <div class="player-copy"><p class="player-name">Cedar</p><p class="player-id">33333333-3333-4333-8333-333333333333</p></div>
-                      <span class="icon-btn"><svg class="ico"><use href="#i-trash"/></svg></span>
+                    <div class="tabs">
+                      <div class="tablist">
+                        <span class="tab"><svg class="ico"><use href="#i-puzzle"/></svg>Mods</span>
+                        <span class="tab"><svg class="ico"><use href="#i-terminal"/></svg>Console</span>
+                        <span class="tab on"><svg class="ico"><use href="#i-users"/></svg>Players</span>
+                        <span class="tab"><svg class="ico"><use href="#i-palette"/></svg>Customize</span>
+                        <span class="tab"><svg class="ico"><use href="#i-sliders"/></svg>Settings</span>
+                      </div>
                     </div>
-                  </div>
-                  <div class="plist">
-                    <div class="plist-head">
-                      <div class="plist-title"><strong>Banned players</strong><span class="count coral">0</span></div>
-                      <span class="app-btn app-btn-danger app-btn-xs"><svg class="ico"><use href="#i-plus"/></svg>Ban Player</span>
+                    <div class="players">
+                      <div class="player-toolbar">
+                        <div class="search"><svg class="ico"><use href="#i-search"/></svg><span>Search players by name or UUID...</span></div>
+                        <div class="seg">
+                          <span class="on">All 3</span>
+                          <span>Operators 2</span>
+                          <span>Whitelist 3</span>
+                          <span>Banned 0</span>
+                        </div>
+                        <span class="app-btn app-btn-secondary app-btn-xs"><svg class="ico"><use href="#i-plus"/></svg>Operator</span>
+                        <span class="app-btn app-btn-secondary app-btn-xs"><svg class="ico"><use href="#i-plus"/></svg>Ban</span>
+                        <span class="app-btn app-btn-primary app-btn-xs"><svg class="ico"><use href="#i-plus"/></svg>Add Player</span>
+                      </div>
+                      <div class="plist">
+                        <div class="player">
+                          <svg class="face" viewBox="0 0 8 8"><rect width="8" height="8" fill="#d7b48a"/><rect width="8" height="3" fill="#6b3e26"/><rect x="1" y="3" width="1" height="2" fill="#6b3e26"/><rect x="6" y="3" width="1" height="2" fill="#6b3e26"/><rect x="2" y="4" width="1" height="1" fill="#3a2718"/><rect x="5" y="4" width="1" height="1" fill="#3a2718"/><rect x="3" y="6" width="2" height="1" fill="#b56b58"/></svg>
+                          <div class="player-copy">
+                            <p class="player-name">Maple</p>
+                            <p class="player-id">11111111-1111-4111-8111-111111111111</p>
+                            <div class="player-pills"><span class="pill">Op · Level 2</span><span class="pill">Whitelisted</span></div>
+                          </div>
+                          <span class="icon-btn"><svg class="ico"><use href="#i-dots"/></svg></span>
+                        </div>
+                        <div class="player">
+                          <svg class="face" viewBox="0 0 8 8"><rect width="8" height="8" fill="#e6c7a8"/><rect width="8" height="3" fill="#2c2a33"/><rect x="1" y="3" width="1" height="2" fill="#2c2a33"/><rect x="6" y="3" width="1" height="2" fill="#2c2a33"/><rect x="2" y="4" width="1" height="1" fill="#2a2118"/><rect x="5" y="4" width="1" height="1" fill="#2a2118"/><rect x="3" y="6" width="2" height="1" fill="#c47b6a"/></svg>
+                          <div class="player-copy">
+                            <p class="player-name">River</p>
+                            <p class="player-id">22222222-2222-4222-8222-222222222222</p>
+                            <div class="player-pills"><span class="pill">Op · Level 1</span><span class="pill">Whitelisted</span></div>
+                          </div>
+                          <span class="icon-btn"><svg class="ico"><use href="#i-dots"/></svg></span>
+                        </div>
+                        <div class="player">
+                          <svg class="face" viewBox="0 0 8 8"><rect width="8" height="8" fill="#c9956c"/><rect width="8" height="3" fill="#8a5a32"/><rect x="1" y="3" width="1" height="2" fill="#8a5a32"/><rect x="6" y="3" width="1" height="2" fill="#8a5a32"/><rect x="2" y="4" width="1" height="1" fill="#3a2718"/><rect x="5" y="4" width="1" height="1" fill="#3a2718"/><rect x="3" y="6" width="2" height="1" fill="#a15c48"/></svg>
+                          <div class="player-copy">
+                            <p class="player-name">Cedar</p>
+                            <p class="player-id">33333333-3333-4333-8333-333333333333</p>
+                            <div class="player-pills"><span class="pill">Whitelisted</span></div>
+                          </div>
+                          <span class="icon-btn"><svg class="ico"><use href="#i-dots"/></svg></span>
+                        </div>
+                      </div>
+                      <div class="menu">
+                        <div class="menu-item"><svg class="ico"><use href="#i-pencil"/></svg>Edit Op level…</div>
+                        <div class="menu-item"><svg class="ico"><use href="#i-users"/></svg>Remove Operator</div>
+                        <div class="menu-item"><svg class="ico"><use href="#i-users"/></svg>Remove from Whitelist</div>
+                        <div class="menu-rule"></div>
+                        <div class="menu-item danger"><svg class="ico"><use href="#i-ban"/></svg>Ban player</div>
+                        <div class="menu-item"><svg class="ico"><use href="#i-id"/></svg>Open player card</div>
+                      </div>
                     </div>
-                    <div class="search"><svg class="ico"><use href="#i-search"/></svg><span>Search players...</span></div>
-                    <p class="empty">No players are banned</p>
                   </div>
                 </div>
               </div>
@@ -697,70 +811,103 @@
                   <div class="chrome-brand"><img class="chrome-logo" src="/app-icon-foreground.png" alt="" width="446" height="199" /><span>ServerForge</span></div>
                   <div class="chrome-win"><span><svg class="ico"><use href="#i-minus"/></svg></span><span><svg class="ico"><use href="#i-square"/></svg></span><span><svg class="ico"><use href="#i-x"/></svg></span></div>
                 </div>
-                <div class="inst-top">
-                  <span class="mark head survival"></span>
-                  <div class="who">
-                    <p class="who-name">survival</p>
-                    <p class="who-meta"><span class="loader-tag fa">Fabric</span><span class="ver">1.21.4</span><span class="path">C:\Servers\survival</span></p>
-                  </div>
-                  <div class="who-actions">
-                    <span class="run-label"><i class="sdot run"></i>Running</span>
-                    <span class="app-btn app-btn-stop"><svg class="ico"><use href="#i-stop"/></svg>Stop Server</span>
-                    <span class="app-btn app-btn-secondary"><svg class="ico"><use href="#i-folder"/></svg>Open Folder</span>
-                  </div>
-                </div>
-                <div class="tabs">
-                  <span class="tab"><svg class="ico"><use href="#i-puzzle"/></svg>Mods</span>
-                  <span class="tab"><svg class="ico"><use href="#i-terminal"/></svg>Console</span>
-                  <span class="tab"><svg class="ico"><use href="#i-users"/></svg>Players</span>
-                  <span class="tab on"><svg class="ico"><use href="#i-palette"/></svg>Customize</span>
-                  <span class="tab"><svg class="ico"><use href="#i-sliders"/></svg>Settings</span>
-                </div>
-                <div class="form">
-                  <div class="card">
-                    <p class="card-label">Server Identity</p>
-                    <div class="icon-row">
-                      <div class="icon-drop"><svg class="ico"><use href="#i-upload"/></svg></div>
-                      <div class="icon-copy">
-                        <strong>Server Icon</strong>
-                        <p>Must be 64x64 PNG. Click or drag to replace.</p>
+                <div class="shell">
+                  <aside class="side">
+                    <div class="side-nav">
+                      <div class="side-item"><svg class="ico"><use href="#i-server"/></svg><span>Library</span></div>
+                      <div class="side-item"><svg class="ico"><use href="#i-search"/></svg><span>Search Mods</span></div>
+                    </div>
+                    <p class="side-kicker">Instances</p>
+                    <div class="side-list">
+                      <div class="side-inst on"><i class="sdot run"></i><span>survival</span><span class="pill">Fabric</span></div>
+                      <div class="side-inst"><i class="sdot start"></i><span>modded</span><span class="pill">Forge</span></div>
+                      <div class="side-inst"><i class="sdot"></i><span>creative</span><span class="pill">Quilt</span></div>
+                    </div>
+                    <div class="side-foot">
+                      <div class="side-new"><svg class="ico"><use href="#i-plus"/></svg>New Instance</div>
+                      <div class="side-settings"><svg class="ico"><use href="#i-settings"/></svg>Settings</div>
+                    </div>
+                  </aside>
+                  <div class="main-pane">
+                    <div class="inst-top">
+                      <span class="mark head survival"></span>
+                      <div class="who">
+                        <p class="who-name">survival</p>
+                        <p class="who-meta"><span class="pill">Fabric</span><span class="ver">1.21.4</span><span class="path">192.168.1.20:25565</span></p>
+                      </div>
+                      <div class="who-actions">
+                        <span class="run-label"><i class="sdot run"></i>Running</span>
+                        <span class="app-btn app-btn-stop"><svg class="ico"><use href="#i-stop"/></svg>Stop Server</span>
+                        <span class="app-btn app-btn-secondary"><svg class="ico"><use href="#i-folder"/></svg>Open Folder</span>
                       </div>
                     </div>
-                    <div class="field">
-                      <p class="flabel">Display Name</p>
-                      <div class="app-input">survival</div>
-                    </div>
-                    <div class="field">
-                      <div class="flabel-row">
-                        <p class="flabel">MOTD (Message of the Day)</p>
-                        <span class="app-btn app-btn-secondary app-btn-xs"><svg class="ico"><use href="#i-pencil"/></svg>Edit</span>
+                    <div class="tabs">
+                      <div class="tablist">
+                        <span class="tab"><svg class="ico"><use href="#i-puzzle"/></svg>Mods</span>
+                        <span class="tab"><svg class="ico"><use href="#i-terminal"/></svg>Console</span>
+                        <span class="tab"><svg class="ico"><use href="#i-users"/></svg>Players</span>
+                        <span class="tab on"><svg class="ico"><use href="#i-palette"/></svg>Customize</span>
+                        <span class="tab"><svg class="ico"><use href="#i-sliders"/></svg>Settings</span>
                       </div>
-                      <div class="motd">A Minecraft Server</div>
+                    </div>
+                    <div class="form">
+                      <div class="card">
+                        <p class="card-label">Server Identity</p>
+                        <div class="icon-row">
+                          <div class="icon-drop"><svg class="ico"><use href="#i-upload"/></svg></div>
+                          <div class="icon-copy">
+                            <strong>Server Icon</strong>
+                            <p>Must be 64x64 PNG. Click or drag to replace.</p>
+                          </div>
+                        </div>
+                        <div class="field">
+                          <p class="flabel">Display Name</p>
+                          <div class="app-input">survival</div>
+                        </div>
+                        <div class="field">
+                          <div class="flabel-row">
+                            <p class="flabel">MOTD (Message of the Day)</p>
+                            <span class="app-btn app-btn-secondary app-btn-xs"><svg class="ico"><use href="#i-pencil"/></svg>Edit</span>
+                          </div>
+                          <div class="motd">A Minecraft Server</div>
+                        </div>
+                      </div>
+                      <div class="card">
+                        <p class="card-label">Connection</p>
+                        <div class="field">
+                          <p class="flabel">Server Port</p>
+                          <div class="app-input">25565</div>
+                        </div>
+                        <div class="field switch-row">
+                          <span>Online mode</span>
+                          <span class="toggle on"><i></i></span>
+                        </div>
+                      </div>
+                      <div class="card">
+                        <p class="card-label">Gameplay</p>
+                        <div class="field">
+                          <p class="flabel">Gamemode</p>
+                          <div class="app-select"><span>Survival</span><svg class="ico"><use href="#i-chevron"/></svg></div>
+                        </div>
+                        <div class="field">
+                          <p class="flabel">Difficulty</p>
+                          <div class="app-select"><span>Easy</span><svg class="ico"><use href="#i-chevron"/></svg></div>
+                        </div>
+                      </div>
+                      <div class="card">
+                        <p class="card-label">World</p>
+                        <div class="field">
+                          <p class="flabel">Level Name</p>
+                          <div class="app-input app-mono">world</div>
+                        </div>
+                        <div class="field">
+                          <p class="flabel">World Type</p>
+                          <div class="app-select"><span>Normal</span><svg class="ico"><use href="#i-chevron"/></svg></div>
+                        </div>
+                      </div>
+                      <div><span class="app-btn app-btn-secondary">Advanced Properties</span></div>
                     </div>
                   </div>
-                  <div class="card">
-                    <p class="card-label">Gameplay</p>
-                    <div class="field">
-                      <p class="flabel">Gamemode</p>
-                      <div class="app-select"><span>Survival</span><svg class="ico"><use href="#i-chevron"/></svg></div>
-                    </div>
-                    <div class="field">
-                      <p class="flabel">Difficulty</p>
-                      <div class="app-select"><span>Easy</span><svg class="ico"><use href="#i-chevron"/></svg></div>
-                    </div>
-                  </div>
-                  <div class="card">
-                    <p class="card-label">World</p>
-                    <div class="field">
-                      <p class="flabel">Level Name</p>
-                      <div class="app-input app-mono">world</div>
-                    </div>
-                    <div class="field">
-                      <p class="flabel">World Type</p>
-                      <div class="app-select"><span>Normal</span><svg class="ico"><use href="#i-chevron"/></svg></div>
-                    </div>
-                  </div>
-                  <div><span class="app-btn app-btn-secondary">Advanced Properties</span></div>
                 </div>
               </div>
             </div>
@@ -772,7 +919,7 @@
         </div>
       </section>
 
-      <section class="story textured" id="local-data" aria-labelledby="local-data-title">
+      <section class="story" id="local-data" aria-labelledby="local-data-title">
         <div class="container story-grid">
           <div class="story-copy">
             <p class="kicker">06 / Local data</p>
@@ -794,43 +941,83 @@
                   <div class="chrome-brand"><img class="chrome-logo" src="/app-icon-foreground.png" alt="" width="446" height="199" /><span>ServerForge</span></div>
                   <div class="chrome-win"><span><svg class="ico"><use href="#i-minus"/></svg></span><span><svg class="ico"><use href="#i-square"/></svg></span><span><svg class="ico"><use href="#i-x"/></svg></span></div>
                 </div>
-                <div class="inst-top">
-                  <span class="mark head survival"></span>
-                  <div class="who">
-                    <p class="who-name">survival</p>
-                    <p class="who-meta"><span class="loader-tag fa">Fabric</span><span class="ver">1.21.4</span><span class="path">C:\Servers\survival</span></p>
-                  </div>
-                  <div class="who-actions">
-                    <span class="run-label"><i class="sdot run"></i>Running</span>
-                    <span class="app-btn app-btn-stop"><svg class="ico"><use href="#i-stop"/></svg>Stop Server</span>
-                    <span class="app-btn app-btn-secondary"><svg class="ico"><use href="#i-folder"/></svg>Open Folder</span>
-                  </div>
-                </div>
-                <div class="tabs">
-                  <span class="tab"><svg class="ico"><use href="#i-puzzle"/></svg>Mods</span>
-                  <span class="tab"><svg class="ico"><use href="#i-terminal"/></svg>Console</span>
-                  <span class="tab"><svg class="ico"><use href="#i-users"/></svg>Players</span>
-                  <span class="tab"><svg class="ico"><use href="#i-palette"/></svg>Customize</span>
-                  <span class="tab on"><svg class="ico"><use href="#i-sliders"/></svg>Settings</span>
-                </div>
-                <div class="form">
-                  <div class="sheet">
-                    <div class="field">
-                      <p class="flabel">Instance Name</p>
-                      <div class="app-input">survival</div>
+                <div class="shell">
+                  <aside class="side">
+                    <div class="side-nav">
+                      <div class="side-item"><svg class="ico"><use href="#i-server"/></svg><span>Library</span></div>
+                      <div class="side-item"><svg class="ico"><use href="#i-search"/></svg><span>Search Mods</span></div>
                     </div>
-                    <div class="field">
-                      <p class="flabel">Server Directory</p>
-                      <div class="app-input is-disabled">C:\Servers\survival</div>
-                      <p class="fhint">Cannot be changed after creation</p>
+                    <p class="side-kicker">Instances</p>
+                    <div class="side-list">
+                      <div class="side-inst on"><i class="sdot run"></i><span>survival</span><span class="pill">Fabric</span></div>
+                      <div class="side-inst"><i class="sdot start"></i><span>modded</span><span class="pill">Forge</span></div>
+                      <div class="side-inst"><i class="sdot"></i><span>creative</span><span class="pill">Quilt</span></div>
                     </div>
-                    <div class="field">
-                      <p class="flabel">Mod Loader</p>
-                      <div class="app-input is-disabled">fabric</div>
+                    <div class="side-foot">
+                      <div class="side-new"><svg class="ico"><use href="#i-plus"/></svg>New Instance</div>
+                      <div class="side-settings"><svg class="ico"><use href="#i-settings"/></svg>Settings</div>
                     </div>
-                    <div class="field">
-                      <p class="flabel">Minecraft Version</p>
-                      <div class="app-input is-disabled">1.21.4</div>
+                  </aside>
+                  <div class="main-pane">
+                    <div class="inst-top">
+                      <span class="mark head survival"></span>
+                      <div class="who">
+                        <p class="who-name">survival</p>
+                        <p class="who-meta"><span class="pill">Fabric</span><span class="ver">1.21.4</span><span class="path">C:\Servers\survival</span></p>
+                      </div>
+                      <div class="who-actions">
+                        <span class="run-label"><i class="sdot run"></i>Running</span>
+                        <span class="app-btn app-btn-stop"><svg class="ico"><use href="#i-stop"/></svg>Stop Server</span>
+                        <span class="app-btn app-btn-secondary"><svg class="ico"><use href="#i-folder"/></svg>Open Folder</span>
+                      </div>
+                    </div>
+                    <div class="tabs">
+                      <div class="tablist">
+                        <span class="tab"><svg class="ico"><use href="#i-puzzle"/></svg>Mods</span>
+                        <span class="tab"><svg class="ico"><use href="#i-terminal"/></svg>Console</span>
+                        <span class="tab"><svg class="ico"><use href="#i-users"/></svg>Players</span>
+                        <span class="tab"><svg class="ico"><use href="#i-palette"/></svg>Customize</span>
+                        <span class="tab on"><svg class="ico"><use href="#i-sliders"/></svg>Settings</span>
+                      </div>
+                    </div>
+                    <div class="form">
+                      <div class="sheet">
+                        <div class="field">
+                          <p class="flabel">Instance Name</p>
+                          <div class="app-input">survival</div>
+                        </div>
+                        <div class="field">
+                          <p class="flabel">Server Directory</p>
+                          <div class="app-input is-disabled">C:\Servers\survival</div>
+                          <p class="fhint">Cannot be changed after creation</p>
+                        </div>
+                        <div class="field">
+                          <p class="flabel">Mod Loader</p>
+                          <div class="app-input is-disabled">fabric</div>
+                        </div>
+                        <div class="field">
+                          <p class="flabel">Minecraft Version</p>
+                          <div class="app-input is-disabled">1.21.4</div>
+                        </div>
+                        <div class="field">
+                          <p class="flabel">Java Arguments</p>
+                          <div class="app-input app-mono">-Xmx4G -Xms2G</div>
+                        </div>
+                      </div>
+                      <div class="action-card">
+                        <div>
+                          <strong>Update Minecraft Version</strong>
+                          <p>Install a different Minecraft version for this instance.</p>
+                        </div>
+                        <span class="app-btn app-btn-secondary app-btn-xs">Update</span>
+                      </div>
+                      <div class="action-card">
+                        <div>
+                          <strong>Duplicate Instance</strong>
+                          <p>Copy this server into a new instance.</p>
+                        </div>
+                        <span class="app-btn app-btn-secondary app-btn-xs">Duplicate</span>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -845,19 +1032,25 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <p>ServerForge · Version 0.1.0 · Windows-first Tauri desktop app · Early software</p>
-        <p>Scorppu</p>
+        <p><a href="/guides/port-forwarding">Port forwarding guide</a> · Scorppu</p>
       </div>
     </footer>
 
     <dialog id="installer-dialog" aria-labelledby="installer-title" aria-describedby="installer-body">
-      <h2 id="installer-title">No public installer</h2>
-      <p id="installer-body">
-        There is no public installer for ServerForge. This button does not
-        download a file or start an install.
-      </p>
-      <button type="button" class="button button-secondary" data-close-installer autofocus>
-        Close
-      </button>
+      <div class="dialog-head">
+        <h2 id="installer-title">No public installer</h2>
+      </div>
+      <div class="dialog-body">
+        <p id="installer-body">
+          There is no public installer for ServerForge. This button does not
+          download a file or start an install.
+        </p>
+      </div>
+      <div class="dialog-foot">
+        <button type="button" class="button button-secondary" data-close-installer autofocus>
+          Close
+        </button>
+      </div>
     </dialog>
 
     <script type="module" src="/src/main.ts"></script>

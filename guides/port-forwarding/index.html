@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Port forwarding — ServerForge</title>
+    <meta
+      name="description"
+      content="How to let friends join a ServerForge Minecraft server: port forwarding, official router guides, firewall notes, and CGNAT alternatives."
+    />
+    <meta name="theme-color" content="#09090b" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+
+    <div class="topbar" id="top">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a class="wordmark" href="/">
+            <img src="/app-icon-foreground.png" alt="" width="446" height="199" />
+            ServerForge
+          </a>
+          <div class="header-tools">
+            <a class="header-link" href="/">Home</a>
+            <p class="version-tag">v0.1.0 · Windows-first</p>
+          </div>
+        </div>
+      </header>
+    </div>
+
+    <main id="content" class="guide-main">
+      <div class="container">
+        <section class="guide-hero" aria-labelledby="guide-title">
+          <p class="eyebrow">Guide</p>
+          <h1 id="guide-title">How to let friends join</h1>
+          <p class="lede">
+            Forward the Minecraft port on your router so people outside your
+            Wi-Fi can connect. ServerForge shows the local LAN IP, gateway, and
+            port for the instance you are running.
+          </p>
+        </section>
+
+        <section class="guide-section" aria-labelledby="steps-title">
+          <h2 id="steps-title">Three steps</h2>
+          <ol class="guide-steps">
+            <li>
+              <div>
+                <strong>Open your router admin page.</strong>
+                Use the gateway address from ServerForge, often something like
+                192.168.1.1, in a browser on the same network.
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Add a TCP port-forwarding rule.</strong>
+                Point the server port, usually 25565, to the local LAN IP of the
+                computer running ServerForge. Protocol is TCP.
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Share your public IP and port.</strong>
+                Friends join with your public IP and the forwarded port, for
+                example 203.0.113.10:25565.
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="guide-section" aria-labelledby="routers-title">
+          <h2 id="routers-title">Official router guides</h2>
+          <p>
+            These pages are the makers’ own support articles for port forwarding
+            or port opening. Router menus differ, so follow the guide for your
+            model.
+          </p>
+          <ul class="guide-links">
+            <li>
+              <a href="https://www.tp-link.com/us/support/faq/1379/" rel="noopener noreferrer">
+                TP-Link
+                <span>How to configure port forwarding on a TP-Link router</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.asus.com/support/faq/1037906/" rel="noopener noreferrer">
+                ASUS
+                <span>How to set up port forwarding on an ASUS router</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://kb.netgear.com/24289/How-do-I-set-up-port-forwarding-to-a-local-server-on-my-NETGEAR-router" rel="noopener noreferrer">
+                Netgear
+                <span>Set up port forwarding to a local server</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://support.linksys.com/kb/article/318-en/" rel="noopener noreferrer">
+                Linksys
+                <span>Port forwarding on a Linksys router</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://help.ui.com/hc/en-us/articles/235723207-UniFi-Gateway-Port-Forwarding" rel="noopener noreferrer">
+                Ubiquiti
+                <span>UniFi Gateway port forwarding</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://eero.com/support/articles/how-do-i-set-up-port-forwarding" rel="noopener noreferrer">
+                Eero
+                <span>How to set up port forwarding</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://support.google.com/googlehome/answer/6274503?hl=en" rel="noopener noreferrer">
+                Google Nest
+                <span>Port forwarding or port opening in the Google Home app</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.dlink.com/en/support/faq/routers/mydlink-routers/dir-880l/how-do-i-configure-port-forwarding-on-my-router" rel="noopener noreferrer">
+                D-Link
+                <span>Configure port forwarding on a D-Link router</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://kb.synology.com/en-global/SRM/tutorial/What_is_port_forwarding" rel="noopener noreferrer">
+                Synology
+                <span>What is port forwarding on Synology Router</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="guide-section" aria-labelledby="firewall-title">
+          <h2 id="firewall-title">Computer firewall</h2>
+          <p>
+            The router rule is not enough if the computer firewall blocks Java
+            or the Minecraft server. Allow the server through on the machine
+            that is hosting it.
+          </p>
+          <div class="guide-note">
+            <p>
+              On Windows, open Windows Defender Firewall and allow the Java
+              runtime or the ServerForge server process for private networks.
+              Microsoft documents this in
+              <a href="https://support.microsoft.com/en-us/windows/security/firewall/risks-of-allowing-apps-through-windows-firewall" rel="noopener noreferrer">Risks of allowing apps through Windows Firewall</a>.
+            </p>
+            <p>
+              On macOS, open System Settings, Network, Firewall, and allow
+              incoming connections for the server process if the firewall is on.
+              Apple documents this in
+              <a href="https://support.apple.com/guide/mac-help/change-firewall-settings-on-mac-mh11783/mac" rel="noopener noreferrer">Change Firewall settings on Mac</a>.
+            </p>
+          </div>
+        </section>
+
+        <section class="guide-section" aria-labelledby="cgnat-title">
+          <h2 id="cgnat-title">If you cannot forward a port</h2>
+          <p>
+            Some connections use CGNAT, or the router is managed by someone
+            else. In that case a public port-forwarding rule may be impossible.
+            These services can still let friends join without opening a port on
+            your router.
+          </p>
+          <ul class="guide-links">
+            <li>
+              <a href="https://playit.gg/" rel="noopener noreferrer">
+                playit.gg
+                <span>A tunnel that gives the server a public address</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://tailscale.com/" rel="noopener noreferrer">
+                Tailscale
+                <span>A private network so friends can reach the LAN address</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>ServerForge · Version 0.1.0 · Windows-first Tauri desktop app · Early software</p>
+        <p><a href="/">Home</a> · Scorppu</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
