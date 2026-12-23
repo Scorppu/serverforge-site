@@ -509,6 +509,10 @@ dialog p {
   padding: 2.5rem 0 4.5rem;
 }
 
+.guide-main.textured {
+  min-height: calc(100svh - var(--header-h) - var(--app-bar-h));
+}
+
 .guide-hero h1 {
   margin-top: 0.7rem;
   color: var(--sf-text);

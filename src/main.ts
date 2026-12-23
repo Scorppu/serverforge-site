@@ -62,18 +62,6 @@ function setCurrent(id: string): void {
       link.removeAttribute("aria-current");
     }
   });
-
-  const scroller = document.querySelector<HTMLElement>(".site-nav");
-  if (!scroller || scroller.scrollWidth <= scroller.clientWidth) return;
-
-  const link = scroller.querySelector<HTMLElement>(`a[href="#${CSS.escape(id)}"]`);
-  if (!link) return;
-
-  const left = link.offsetLeft - (scroller.clientWidth - link.clientWidth) / 2;
-  scroller.scrollTo({
-    left: Math.max(0, left),
-    behavior: prefersReducedMotion.matches ? "auto" : "smooth",
-  });
 }
 
 function updateCurrent(): void {
