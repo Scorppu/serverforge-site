@@ -2317,3 +2317,68 @@ html.welcome-leave .welcome {
     animation: none;
   }
 }
+
+.app-stage .inst-card.is-dim {
+  opacity: 0.38;
+}
+
+.app-stage .search.is-demo {
+  color: var(--sf-text);
+  border-color: var(--sf-focus-border);
+}
+
+.app-stage .menu.is-away {
+  visibility: hidden;
+}
+
+.app-stage .app-btn.is-hot,
+.app-stage .cmd-send.is-hot {
+  filter: brightness(1.12);
+}
+
+.app-stage .app-btn-secondary.is-hot {
+  background: var(--sf-hover);
+  color: var(--sf-text);
+}
+
+.app-stage .app-input.is-hot {
+  border-color: var(--sf-focus-border);
+}
+
+.app-stage .demo-caret {
+  display: inline-block;
+  width: 0.45ch;
+  height: 0.85em;
+  margin-left: 0.06ch;
+  background: currentColor;
+  vertical-align: text-bottom;
+  animation: typed-blink 1.05s steps(1, end) infinite;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .app-stage .inst-card,
+  .app-stage .toggle,
+  .app-stage .toggle i,
+  .app-stage .mod-glyph,
+  .app-stage .mod-name,
+  .app-stage .mod-by,
+  .app-stage .menu,
+  .app-stage .app-btn,
+  .app-stage .cmd-send,
+  .app-stage .app-input,
+  .app-stage .search {
+    transition:
+      opacity 180ms ease,
+      background-color 180ms ease,
+      border-color 180ms ease,
+      color 180ms ease,
+      transform 180ms ease,
+      filter 180ms ease;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-stage .demo-caret {
+    display: none;
+  }
+}
