@@ -220,6 +220,7 @@ a {
 
 .button-secondary {
   border-color: var(--sf-border);
+  background: var(--sf-bg);
   color: var(--sf-text-muted);
 }
 
