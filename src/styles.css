@@ -2318,8 +2318,8 @@ html.welcome-leave .welcome {
   }
 }
 
-.app-stage .inst-card.is-dim {
-  opacity: 0.38;
+.app-stage .inst-card[hidden] {
+  display: none;
 }
 
 .app-stage .search.is-demo {

@@ -86,15 +86,29 @@ async function typeInto(
   el: HTMLElement,
   text: string,
   ms: number,
+  onTyped?: (typed: string) => void,
 ): Promise<boolean> {
   let typed = "";
   setTyped(el, typed, true);
+  onTyped?.(typed);
   for (const ch of text) {
     if (!(await wait(runner, gen, ms))) return false;
     typed += ch;
     setTyped(el, typed, true);
+    onTyped?.(typed);
   }
   return true;
+}
+
+function instanceName(card: HTMLElement): string {
+  return (card.querySelector(".inst-name")?.textContent ?? "").trim().toLowerCase();
+}
+
+function filterLibraryCards(cards: HTMLElement[], query: string): void {
+  const needle = query.trim().toLowerCase();
+  cards.forEach((card) => {
+    card.hidden = needle.length > 0 && !instanceName(card).includes(needle);
+  });
 }
 
 function setPill(el: HTMLElement, kind: "run" | "start" | "stop", label: string): void {
@@ -110,15 +124,17 @@ async function playHero(runner: Runner, gen: number): Promise<boolean> {
   const search = runner.stage.querySelector<HTMLElement>(".lib-filters .search");
   const label = search?.querySelector("span");
   const cards = [...runner.stage.querySelectorAll<HTMLElement>(".inst-card")];
-  if (!search || !label || cards.length < 3) return false;
+  const grid = runner.stage.querySelector<HTMLElement>(".lib-grid");
+  if (!search || !label || !grid || cards.length < 3) return false;
+  grid.style.minHeight = `${Math.ceil(grid.getBoundingClientRect().height)}px`;
 
   if (!(await wait(runner, gen, 700))) return false;
   search.classList.add("is-demo");
-  if (!(await typeInto(runner, gen, label, "sur", 110))) return false;
-  cards[1]?.classList.add("is-dim");
-  cards[2]?.classList.add("is-dim");
+  if (!(await typeInto(runner, gen, label, "sur", 110, (typed) => filterLibraryCards(cards, typed)))) {
+    return false;
+  }
   if (!(await wait(runner, gen, 1500))) return false;
-  cards.forEach((card) => card.classList.remove("is-dim"));
+  filterLibraryCards(cards, "");
   label.textContent = "Search instances";
   search.classList.remove("is-demo");
   return wait(runner, gen, 900);
