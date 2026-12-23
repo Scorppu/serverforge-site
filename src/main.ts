@@ -70,6 +70,20 @@ guideSearch?.form?.addEventListener("submit", (event) => {
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 bindScrollType(prefersReducedMotion);
 startWelcome(prefersReducedMotion);
+
+document.querySelectorAll<HTMLAnchorElement>("a.wordmark").forEach((wordmark) => {
+  wordmark.addEventListener("click", (event) => {
+    if (wordmark.getAttribute("href") !== "#top") return;
+    event.preventDefault();
+    window.scrollTo({
+      top: 0,
+      behavior: prefersReducedMotion.matches ? "auto" : "smooth",
+    });
+    if (location.hash !== "#top") {
+      history.replaceState(null, "", "#top");
+    }
+  });
+});
 let currentId = "";
 
 function headerOffset(): number {
