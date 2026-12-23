@@ -156,27 +156,25 @@
           </a>
           <nav class="site-nav" aria-label="Primary">
             <a href="/guides/">Guides</a>
-            <a href="/guides/port-forwarding">Port forwarding</a>
           </nav>
-          <p class="version-tag">v0.1.0</p>
+          <div class="header-tools">
+            <p class="version-tag">Version 0.1.0</p>
+            <button
+              type="button"
+              class="button button-primary"
+              data-open-installer
+              aria-describedby="installer-note"
+            >
+              Get the app
+            </button>
+          </div>
         </div>
       </header>
-      <div class="app-bar">
-        <div class="container app-bar-inner">
-          <button
-            type="button"
-            class="button button-primary"
-            data-open-installer
-            aria-describedby="installer-note"
-          >
-            Get the app
-          </button>
-        </div>
-      </div>
     </div>
 
     <main id="content">
-      <section class="hero textured" aria-labelledby="hero-title">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-stage textured">
         <div class="container hero-grid">
           <div class="hero-copy">
             <p class="eyebrow">Local Minecraft servers</p>
@@ -295,6 +293,7 @@
               </p>
             </div>
           </aside>
+        </div>
         </div>
         <div class="container hero-index">
           <nav class="section-index" aria-label="Sections">
@@ -1012,9 +1011,32 @@
     </main>
 
     <footer class="site-footer">
-      <div class="container footer-inner">
-        <p>ServerForge · Version 0.1.0 · Tauri desktop app · Early software</p>
-        <p><a href="/guides/">Guides</a> · <a href="/guides/port-forwarding">Port forwarding guide</a> · Scorppu</p>
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">ServerForge</p>
+          <p>Tauri desktop app for local Minecraft server instances. Version 0.1.0. Early software.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Site">
+          <p class="footer-heading">Site</p>
+          <a href="/">Home</a>
+          <a href="/guides/">Guides</a>
+        </nav>
+        <nav class="footer-nav" aria-label="Home sections">
+          <p class="footer-heading">On the home page</p>
+          <a href="#instances">Instances</a>
+          <a href="#live-console">Live console</a>
+          <a href="#modrinth">Modrinth</a>
+          <a href="#players">Players</a>
+          <a href="#customization">Customization</a>
+          <a href="#local-data">Local data</a>
+        </nav>
+        <nav class="footer-nav" aria-label="Guides">
+          <p class="footer-heading">Guides</p>
+          <a href="/guides/port-forwarding">Port forwarding</a>
+        </nav>
+      </div>
+      <div class="container footer-base">
+        <p>Scorppu</p>
       </div>
     </footer>
 

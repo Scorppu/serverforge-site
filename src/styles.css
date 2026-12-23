@@ -22,7 +22,6 @@
   --sf-exit: #c4473d;
   --sf-console: #0e0e10;
   --header-h: 3.5rem;
-  --app-bar-h: 3.15rem;
   --content: 1120px;
   --app-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   color-scheme: dark;
@@ -44,7 +43,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 8rem;
+  scroll-padding-top: 4.75rem;
 }
 
 body {
@@ -151,6 +150,13 @@ a {
   scrollbar-width: none;
 }
 
+.header-tools {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 0 0 auto;
+}
+
 .site-nav::-webkit-scrollbar {
   display: none;
 }
@@ -174,21 +180,15 @@ a {
 }
 
 .version-tag {
-  color: var(--sf-text-muted);
-  font-size: 0.875rem;
+  margin: 0;
+  padding-left: 0.75rem;
+  border-left: 1px solid var(--sf-border);
+  color: var(--sf-text-dim);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
   white-space: nowrap;
-}
-
-.app-bar {
-  border-bottom: 1px solid var(--sf-border);
-  background: var(--sf-raised);
-}
-
-.app-bar-inner {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  min-height: var(--app-bar-h);
 }
 
 .button {
@@ -232,11 +232,20 @@ a {
   display: flex;
   flex-direction: column;
   padding: 0 0 1.25rem;
+  background: var(--sf-bg);
+}
+
+.hero-stage {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
 }
 
 .textured {
   position: relative;
   isolation: isolate;
+  overflow: hidden;
+  background-color: var(--sf-bg);
 }
 
 .welcome.textured {
@@ -247,11 +256,16 @@ a {
   content: "";
   position: absolute;
   inset: 0;
-  z-index: -1;
+  z-index: 0;
   pointer-events: none;
   background-image: radial-gradient(circle, #343536 1px, transparent 1px);
   background-size: 1.5rem 1.5rem;
   background-position: -0.4rem -0.4rem;
+}
+
+.textured > * {
+  position: relative;
+  z-index: 1;
 }
 
 .hero-rule-wrap {
@@ -415,6 +429,7 @@ a {
 
 .story {
   padding: 1.15rem 0 4.25rem;
+  background: var(--sf-bg);
 }
 
 .story + .story {
@@ -447,22 +462,50 @@ a {
 
 .site-footer {
   border-top: 1px solid var(--sf-border);
-  padding: 1.6rem 0 2.4rem;
+  padding: 2rem 0 2.2rem;
+  background: var(--sf-bg);
   color: var(--sf-text-muted);
   font-size: 0.875rem;
 }
 
-.footer-inner {
+.footer-grid {
   display: grid;
-  gap: 0.35rem;
+  gap: 1.5rem 2rem;
+}
+
+.footer-brand {
+  display: grid;
+  gap: 0.45rem;
+  max-width: 22rem;
+}
+
+.footer-name,
+.footer-heading {
+  color: var(--sf-text);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.footer-nav {
+  display: grid;
+  align-content: start;
+  gap: 0.4rem;
 }
 
 .site-footer a {
   color: var(--sf-text-muted);
+  text-decoration: none;
+  width: fit-content;
 }
 
 .site-footer a:hover {
   color: var(--sf-text);
+}
+
+.footer-base {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--sf-border);
 }
 
 dialog {
@@ -510,7 +553,44 @@ dialog p {
 }
 
 .guide-main.textured {
-  min-height: calc(100svh - var(--header-h) - var(--app-bar-h));
+  min-height: calc(100svh - var(--header-h));
+}
+
+.guide-search {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 1rem;
+}
+
+.guide-search label {
+  color: var(--sf-text-muted);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.guide-search input {
+  width: 100%;
+  min-height: 2.6rem;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid var(--sf-border);
+  border-radius: 0.75rem;
+  background: var(--sf-input);
+  color: var(--sf-text);
+  font: inherit;
+}
+
+.guide-search input::placeholder {
+  color: var(--sf-text-dim);
+}
+
+.guide-empty {
+  margin-top: 1rem;
+  color: var(--sf-text-muted);
+}
+
+.guide-links [hidden],
+.guide-empty[hidden] {
+  display: none;
 }
 
 .guide-hero h1 {
@@ -647,7 +727,7 @@ dialog p {
 
 @media (max-width: 899px) {
   html {
-    scroll-padding-top: 8.2rem;
+    scroll-padding-top: 7.25rem;
   }
 
   .container {
@@ -655,9 +735,13 @@ dialog p {
   }
 
   .hero {
-    min-height: calc(100svh - 8.75rem);
+    min-height: calc(100svh - 7.25rem);
     padding-top: 1.45rem;
     padding-bottom: 0;
+  }
+
+  .hero-stage {
+    padding-bottom: 0.35rem;
   }
 
   .hero h1 {
@@ -685,8 +769,13 @@ dialog p {
     margin-left: 0;
   }
 
-  .version-tag {
+  .header-tools {
     margin-left: auto;
+  }
+
+  .version-tag {
+    padding-left: 0;
+    border-left: 0;
   }
 
   .actions {
@@ -697,15 +786,20 @@ dialog p {
 
 @media (min-width: 900px) {
   .hero {
-    min-height: calc(100svh - var(--header-h) - var(--app-bar-h));
+    min-height: calc(100svh - var(--header-h));
     padding-bottom: 1.35rem;
   }
 
-  .hero-grid {
+  .hero-stage .hero-grid {
     margin-top: auto;
+    margin-bottom: auto;
     grid-template-columns: minmax(0, 1fr) minmax(320px, 32rem);
     column-gap: clamp(2.5rem, 5vw, 5.5rem);
     align-items: center;
+  }
+
+  .footer-grid {
+    grid-template-columns: minmax(14rem, 1.4fr) repeat(3, minmax(0, 1fr));
   }
 
   .hero-side {
