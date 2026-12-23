@@ -3,6 +3,7 @@ import "@fontsource/inter/latin-500.css";
 import "@fontsource/inter/latin-600.css";
 import "@fontsource/inter/latin-700.css";
 import "./styles.css";
+import { bindDotField } from "./dot-field";
 import { bindPreviewDemos } from "./preview-demo";
 import { bindScrollType, updateScrollType } from "./scroll-type";
 import { startWelcome } from "./welcome";
@@ -72,6 +73,7 @@ const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)
 bindScrollType(prefersReducedMotion);
 startWelcome(prefersReducedMotion);
 bindPreviewDemos(prefersReducedMotion);
+bindDotField(prefersReducedMotion);
 
 document.querySelectorAll<HTMLAnchorElement>("a.wordmark").forEach((wordmark) => {
   wordmark.addEventListener("click", (event) => {

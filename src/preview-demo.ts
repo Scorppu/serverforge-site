@@ -145,14 +145,14 @@ async function playInstances(runner: Runner, gen: number): Promise<boolean> {
   const pill = card?.querySelector<HTMLElement>(".pill.start, .pill.run");
   const side = runner.stage.querySelectorAll<HTMLElement>(".side-inst")[1];
   const dot = side?.querySelector<HTMLElement>(".sdot");
-  if (!pill || !dot) return false;
+  if (!pill) return false;
 
   if (!(await wait(runner, gen, 800))) return false;
   setPill(pill, "run", "Running");
-  setDot(dot, "run");
+  if (dot) setDot(dot, "run");
   if (!(await wait(runner, gen, 1700))) return false;
   setPill(pill, "start", "Starting");
-  setDot(dot, "start");
+  if (dot) setDot(dot, "start");
   return wait(runner, gen, 900);
 }
 

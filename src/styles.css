@@ -234,13 +234,48 @@ a {
   display: flex;
   flex-direction: column;
   padding: 0 0 1.25rem;
-  background: var(--sf-bg);
+  background: transparent;
 }
 
 .hero-stage {
   display: flex;
   flex: 1 1 auto;
   flex-direction: column;
+}
+
+.dot-page {
+  position: relative;
+  isolation: isolate;
+  background-color: var(--sf-bg);
+}
+
+.dot-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: radial-gradient(circle, #343536 1px, transparent 1px);
+  background-size: 1.5rem 1.5rem;
+  background-position: -0.4rem -0.4rem;
+}
+
+.dot-page.is-live::before {
+  display: none;
+}
+
+.dot-field {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.dot-page > *:not(.dot-field) {
+  position: relative;
+  z-index: 1;
 }
 
 .textured {
@@ -446,7 +481,7 @@ a {
 
 .story {
   padding: 3.5rem 0;
-  background: var(--sf-bg);
+  background: transparent;
 }
 
 .story + .story {
@@ -2078,6 +2113,7 @@ html.welcome-leave .welcome {
 }
 
 .player.is-open {
+  flex-wrap: wrap;
   background: color-mix(in srgb, var(--sf-hover) 55%, transparent);
 }
 
@@ -2127,6 +2163,16 @@ html.welcome-leave .welcome {
   height: 2.15rem;
   flex: none;
   border-radius: 0.5rem;
+}
+
+img.face {
+  display: block;
+  object-fit: cover;
+  image-rendering: pixelated;
+}
+
+.app-stage .player:not(.is-open) .menu {
+  display: none;
 }
 
 .menu {
@@ -2380,7 +2426,9 @@ html.welcome-leave .welcome {
 }
 
 @media (forced-colors: active), (prefers-contrast: more) {
-  .textured::before {
+  .textured::before,
+  .dot-page::before,
+  .dot-field {
     display: none;
   }
 }
@@ -2486,6 +2534,10 @@ html.welcome-leave .welcome {
   .sdot.start,
   .pill.start i {
     animation: none;
+  }
+
+  .dot-field {
+    display: none;
   }
 }
 
