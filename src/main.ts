@@ -44,9 +44,46 @@ dialog?.addEventListener("close", () => {
   opener?.focus();
 });
 
+const guideSearch = document.querySelector<HTMLInputElement>("#guide-search");
+const guideItems = document.querySelectorAll<HTMLElement>("[data-guide-item]");
+const guideEmpty = document.querySelector<HTMLElement>("[data-guide-empty]");
+
+function filterGuides(): void {
+  if (!guideSearch) return;
+  const query = guideSearch.value.trim().toLowerCase();
+  let visible = 0;
+  guideItems.forEach((item) => {
+    const haystack = (item.dataset.guideText ?? item.textContent ?? "").toLowerCase();
+    const match = query.length === 0 || haystack.includes(query);
+    item.hidden = !match;
+    if (match) visible += 1;
+  });
+  if (guideEmpty) guideEmpty.hidden = visible !== 0;
+}
+
+guideSearch?.addEventListener("input", filterGuides);
+guideSearch?.form?.addEventListener("submit", (event) => {
+  event.preventDefault();
+  filterGuides();
+});
+
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 bindScrollType(prefersReducedMotion);
 startWelcome(prefersReducedMotion);
+
+document.querySelectorAll<HTMLAnchorElement>("a.wordmark").forEach((wordmark) => {
+  wordmark.addEventListener("click", (event) => {
+    if (wordmark.getAttribute("href") !== "#top") return;
+    event.preventDefault();
+    window.scrollTo({
+      top: 0,
+      behavior: prefersReducedMotion.matches ? "auto" : "smooth",
+    });
+    if (location.hash !== "#top") {
+      history.replaceState(null, "", "#top");
+    }
+  });
+});
 let currentId = "";
 
 function headerOffset(): number {
@@ -61,19 +98,6 @@ function setCurrent(id: string): void {
     } else {
       link.removeAttribute("aria-current");
     }
-  });
-
-  const bar = document.querySelector<HTMLElement>(".mobile-nav");
-  const scroller = document.querySelector<HTMLElement>(".mobile-nav-scroll");
-  if (!bar || !scroller || getComputedStyle(bar).display === "none") return;
-
-  const link = scroller.querySelector<HTMLElement>(`a[href="#${CSS.escape(id)}"]`);
-  if (!link) return;
-
-  const left = link.offsetLeft - (scroller.clientWidth - link.clientWidth) / 2;
-  scroller.scrollTo({
-    left: Math.max(0, left),
-    behavior: prefersReducedMotion.matches ? "auto" : "smooth",
   });
 }
 

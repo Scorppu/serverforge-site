@@ -1,6 +1,7 @@
 const TYPE_SELECTOR = [
   ".eyebrow",
   ".hero h1",
+  ".guide-hero h1",
   ".lede",
   ".version-line",
   ".hero .note",

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Guides — ServerForge</title>
+    <meta
+      name="description"
+      content="ServerForge guides for running a local Minecraft server, including how to let friends join."
+    />
+    <meta name="theme-color" content="#09090b" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+
+    <div class="topbar" id="top">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a class="wordmark" href="/">
+            <img src="/app-icon-foreground.png" alt="" width="446" height="199" />
+            ServerForge
+          </a>
+          <nav class="site-nav" aria-label="Primary">
+            <a href="/">Home</a>
+            <a href="/guides/" aria-current="page">Guides</a>
+          </nav>
+          <div class="header-tools">
+            <p class="version-tag">Version 0.1.0</p>
+            <button
+              type="button"
+              class="button button-primary"
+              data-open-installer
+              aria-describedby="installer-note"
+            >
+              Get the app
+            </button>
+          </div>
+        </div>
+      </header>
+    </div>
+
+    <main id="content" class="guide-main textured">
+      <div class="container">
+        <section class="guide-hero" aria-labelledby="guides-title">
+          <p class="eyebrow">Guides</p>
+          <h1 id="guides-title">Guides for the server on your machine</h1>
+          <p class="lede">
+            These pages cover the steps around a ServerForge instance, starting
+            with how to let friends join.
+          </p>
+        </section>
+
+        <section class="guide-section" aria-labelledby="guide-list-title">
+          <h2 id="guide-list-title">Available guides</h2>
+          <form class="guide-search" role="search" data-guide-search>
+            <label for="guide-search">Search guides</label>
+            <input
+              id="guide-search"
+              type="search"
+              name="q"
+              placeholder="Search by title or topic"
+              autocomplete="off"
+            />
+          </form>
+          <ul class="guide-links" data-guide-list>
+            <li data-guide-item data-guide-text="Port forwarding How to let friends join a ServerForge Minecraft server router firewall">
+              <a href="/guides/port-forwarding/">
+                Port forwarding
+                <span>How to let friends join a ServerForge Minecraft server</span>
+              </a>
+            </li>
+          </ul>
+          <p class="guide-empty" data-guide-empty hidden>No guides match that search.</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">ServerForge</p>
+          <p>Tauri desktop app for local Minecraft server instances. Version 0.1.0. Early software.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Site">
+          <p class="footer-heading">Site</p>
+          <a href="/">Home</a>
+          <a href="/guides/">Guides</a>
+        </nav>
+        <nav class="footer-nav" aria-label="Home sections">
+          <p class="footer-heading">On the home page</p>
+          <a href="/#instances">Instances</a>
+          <a href="/#live-console">Live console</a>
+          <a href="/#modrinth">Modrinth</a>
+          <a href="/#players">Players</a>
+          <a href="/#customization">Customization</a>
+          <a href="/#local-data">Local data</a>
+        </nav>
+        <nav class="footer-nav" aria-label="Guides">
+          <p class="footer-heading">Guides</p>
+          <a href="/guides/port-forwarding">Port forwarding</a>
+        </nav>
+      </div>
+      <div class="container footer-base">
+        <p>Scorppu</p>
+      </div>
+    </footer>
+
+    <p class="note" id="installer-note" hidden>
+      Placeholder. No installer is served from this page.
+    </p>
+    <dialog id="installer-dialog" aria-labelledby="installer-title" aria-describedby="installer-body">
+      <div class="dialog-head">
+        <h2 id="installer-title">No public installer</h2>
+      </div>
+      <div class="dialog-body">
+        <p id="installer-body">
+          There is no public installer for ServerForge. This button does not
+          download a file or start an install.
+        </p>
+      </div>
+      <div class="dialog-foot">
+        <button type="button" class="button button-secondary" data-close-installer autofocus>
+          Close
+        </button>
+      </div>
+    </dialog>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

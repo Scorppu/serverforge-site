@@ -1,6 +1,6 @@
 # ServerForge
 
-Product page for ServerForge, a Windows-first Tauri desktop app for creating and managing local Minecraft server instances. Version 0.1.0. Early software.
+Product page for ServerForge, a Tauri desktop app for creating and managing local Minecraft server instances. Version 0.1.0. Early software.
 
 There is no public installer. “Get the app” explains that and does not download anything.
 
@@ -18,6 +18,8 @@ npm run preview
 `npm run build` writes the static site to `out/`.
 
 `npm run preview` serves the `out/` build locally.
+
+The guides index is a static page at `/guides/`. The port-forwarding guide is a static page at `/guides/port-forwarding`. A production build writes `out/guides/index.html` and `out/guides/port-forwarding/index.html`. `public/_redirects` proxies `/guides` and `/guides/port-forwarding` to those directories with status 200, so a direct load or refresh stays on the app URL. Do not rewrite those paths to a `.html` file: Cloudflare Pages canonicalizes `.html` URLs back to the extensionless path and can loop.
 
 ## Cloudflare Pages
 
