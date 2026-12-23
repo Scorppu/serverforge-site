@@ -21,12 +21,25 @@
             <img src="/app-icon-foreground.png" alt="" width="446" height="199" />
             ServerForge
           </a>
-          <div class="header-tools">
-            <a class="header-link" href="/">Home</a>
-            <p class="version-tag">v0.1.0 · Windows-first</p>
-          </div>
+          <nav class="site-nav" aria-label="Primary">
+            <a href="/">Home</a>
+            <a href="/guides/port-forwarding" aria-current="page">Port forwarding</a>
+          </nav>
+          <p class="version-tag">v0.1.0</p>
         </div>
       </header>
+      <div class="app-bar">
+        <div class="container app-bar-inner">
+          <button
+            type="button"
+            class="button button-primary"
+            data-open-installer
+            aria-describedby="installer-note"
+          >
+            Get the app
+          </button>
+        </div>
+      </div>
     </div>
 
     <main id="content" class="guide-main">
@@ -184,10 +197,30 @@
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <p>ServerForge · Version 0.1.0 · Windows-first Tauri desktop app · Early software</p>
+        <p>ServerForge · Version 0.1.0 · Tauri desktop app · Early software</p>
         <p><a href="/">Home</a> · Scorppu</p>
       </div>
     </footer>
+
+    <p class="note" id="installer-note" hidden>
+      Placeholder. No installer is served from this page.
+    </p>
+    <dialog id="installer-dialog" aria-labelledby="installer-title" aria-describedby="installer-body">
+      <div class="dialog-head">
+        <h2 id="installer-title">No public installer</h2>
+      </div>
+      <div class="dialog-body">
+        <p id="installer-body">
+          There is no public installer for ServerForge. This button does not
+          download a file or start an install.
+        </p>
+      </div>
+      <div class="dialog-foot">
+        <button type="button" class="button button-secondary" data-close-installer autofocus>
+          Close
+        </button>
+      </div>
+    </dialog>
 
     <script type="module" src="/src/main.ts"></script>
   </body>

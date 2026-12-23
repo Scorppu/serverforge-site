@@ -63,9 +63,8 @@ function setCurrent(id: string): void {
     }
   });
 
-  const bar = document.querySelector<HTMLElement>(".mobile-nav");
-  const scroller = document.querySelector<HTMLElement>(".mobile-nav-scroll");
-  if (!bar || !scroller || getComputedStyle(bar).display === "none") return;
+  const scroller = document.querySelector<HTMLElement>(".site-nav");
+  if (!scroller || scroller.scrollWidth <= scroller.clientWidth) return;
 
   const link = scroller.querySelector<HTMLElement>(`a[href="#${CSS.escape(id)}"]`);
   if (!link) return;

@@ -1,6 +1,6 @@
 # ServerForge
 
-Product page for ServerForge, a Windows-first Tauri desktop app for creating and managing local Minecraft server instances. Version 0.1.0. Early software.
+Product page for ServerForge, a Tauri desktop app for creating and managing local Minecraft server instances. Version 0.1.0. Early software.
 
 There is no public installer. “Get the app” explains that and does not download anything.
 
