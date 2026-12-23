@@ -1,2 +1,6 @@
-/guides/port-forwarding /guides/port-forwarding.html 200
-/guides/port-forwarding/ /guides/port-forwarding/index.html 200
+# Cloudflare Pages pretty URLs 308 a .html path back to the extensionless
+# route. A 200 rewrite whose destination ends in .html is canonicalized the
+# same way, which loops /guides/port-forwarding onto itself.
+# The directory index serves /guides/port-forwarding/. Proxy the app's
+# no-slash URL to that directory so the response stays 200.
+/guides/port-forwarding /guides/port-forwarding/ 200

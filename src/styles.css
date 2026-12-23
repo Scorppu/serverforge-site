@@ -496,13 +496,22 @@ dialog p {
 }
 
 .guide-section a,
-.guide-note a {
+.guide-note a,
+.guide-links a {
   color: var(--sf-text);
   text-underline-offset: 2px;
 }
 
+.guide-section a:visited,
+.guide-note a:visited,
+.guide-links a:visited {
+  color: var(--sf-text);
+}
+
 .guide-section a:hover,
-.guide-note a:hover {
+.guide-note a:hover,
+.guide-section a:visited:hover,
+.guide-note a:visited:hover {
   color: var(--sf-brand-hover);
 }
 
@@ -563,6 +572,10 @@ dialog p {
   background: var(--sf-card);
   color: var(--sf-text);
   text-decoration: none;
+}
+
+.guide-links a:visited {
+  color: var(--sf-text);
 }
 
 .guide-links a:hover {
@@ -1786,8 +1799,8 @@ html.welcome-leave .welcome {
 
 .seg {
   display: inline-flex;
+  flex-wrap: wrap;
   max-width: 100%;
-  overflow-x: auto;
   padding: 0.18rem;
   border-radius: 9999px;
   background: var(--sf-button);
@@ -1816,10 +1829,15 @@ html.welcome-leave .welcome {
 
 .player {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.55rem;
   min-width: 0;
   padding: 0.65rem 0.55rem 0.65rem 0.75rem;
+}
+
+.player.is-open {
+  background: color-mix(in srgb, var(--sf-hover) 55%, transparent);
 }
 
 .player + .player {
@@ -1856,6 +1874,10 @@ html.welcome-leave .welcome {
   color: var(--sf-text-dim);
 }
 
+.icon-btn.is-open {
+  color: var(--sf-text);
+}
+
 .face {
   width: 2.15rem;
   height: 2.15rem;
@@ -1864,14 +1886,26 @@ html.welcome-leave .welcome {
 }
 
 .menu {
-  align-self: flex-end;
-  min-width: 11.5rem;
+  flex: 0 0 auto;
+  width: min(12.5rem, 100%);
   max-width: 100%;
+  margin: 0.2rem 0 0.05rem auto;
   padding: 0.25rem;
   border: 1px solid var(--sf-border);
   border-radius: 1rem;
   background: var(--sf-menu);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.player.is-open::after {
+  content: "";
+  flex: 1 0 100%;
+  order: 1;
+  height: 0;
+}
+
+.player.is-open .menu {
+  order: 2;
 }
 
 .menu-item {
@@ -2112,6 +2146,36 @@ html.welcome-leave .welcome {
 
   .who-actions {
     width: 100%;
+  }
+}
+
+@container stage (max-width: 23.5rem) {
+  .shell {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 0 0.45rem 0.45rem;
+  }
+
+  .side {
+    display: none;
+  }
+
+  .tabs {
+    padding: 0.7rem 0.7rem 0.15rem;
+  }
+
+  .tablist {
+    display: flex;
+    width: 100%;
+  }
+
+  .tab {
+    padding: 0.32rem 0.58rem;
+  }
+
+  .players,
+  .pane {
+    padding-left: 0.7rem;
+    padding-right: 0.7rem;
   }
 }
 

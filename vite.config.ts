@@ -1,22 +1,32 @@
-import { copyFileSync, mkdirSync } from "node:fs";
-import { dirname, resolve } from "node:path";
 import { defineConfig, type Plugin } from "vite";
 
-function emitGuidePrettyUrl(): Plugin {
+function serveGuideWithoutTrailingSlash(): Plugin {
+  const rewrite = (req: { url?: string }) => {
+    if (req.url === "/guides/port-forwarding" || req.url?.startsWith("/guides/port-forwarding?")) {
+      req.url = req.url.replace("/guides/port-forwarding", "/guides/port-forwarding/");
+    }
+  };
+
   return {
-    name: "emit-guide-pretty-url",
-    closeBundle() {
-      const from = resolve("out/guides/port-forwarding/index.html");
-      const to = resolve("out/guides/port-forwarding.html");
-      mkdirSync(dirname(to), { recursive: true });
-      copyFileSync(from, to);
+    name: "serve-guide-without-trailing-slash",
+    configureServer(server) {
+      server.middlewares.use((req, _res, next) => {
+        rewrite(req);
+        next();
+      });
+    },
+    configurePreviewServer(server) {
+      server.middlewares.use((req, _res, next) => {
+        rewrite(req);
+        next();
+      });
     },
   };
 }
 
 export default defineConfig({
   appType: "mpa",
-  plugins: [emitGuidePrettyUrl()],
+  plugins: [serveGuideWithoutTrailingSlash()],
   build: {
     outDir: "out",
     emptyOutDir: true,

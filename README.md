@@ -19,7 +19,7 @@ npm run preview
 
 `npm run preview` serves the `out/` build locally.
 
-The port-forwarding guide is a static page at `/guides/port-forwarding`. A production build writes `out/guides/port-forwarding.html` and `out/guides/port-forwarding/index.html`, and `public/_redirects` keeps that exact path resolving on Cloudflare Pages, so a direct load or refresh does not 404.
+The port-forwarding guide is a static page at `/guides/port-forwarding`. A production build writes `out/guides/port-forwarding/index.html`. `public/_redirects` proxies `/guides/port-forwarding` to that directory with status 200, so a direct load or refresh stays on the app URL. Do not rewrite that path to a `.html` file: Cloudflare Pages canonicalizes `.html` URLs back to the extensionless path and can loop.
 
 ## Cloudflare Pages
 
