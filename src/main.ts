@@ -4,6 +4,7 @@ import "@fontsource/inter/latin-600.css";
 import "@fontsource/inter/latin-700.css";
 import "./styles.css";
 import { bindDotField } from "./dot-field";
+import { bindDownloadButtons } from "./download-os";
 import { applyDotPageLayout } from "./page-layout";
 import { bindPreviewDemos } from "./preview-demo";
 import { bindScrollType, updateScrollType } from "./scroll-type";
@@ -17,6 +18,8 @@ const sectionIds = [
   "customization",
   "local-data",
 ] as const;
+
+bindDownloadButtons();
 
 const dialog = document.querySelector<HTMLDialogElement>("#installer-dialog");
 let opener: HTMLElement | null = null;
@@ -51,7 +54,7 @@ function bindListSearch(
   inputSelector: string,
   itemSelector: string,
   emptySelector: string,
-  textKey: "guideText" | "releaseText",
+  textKey: "guideText",
 ): void {
   const search = document.querySelector<HTMLInputElement>(inputSelector);
   const items = document.querySelectorAll<HTMLElement>(itemSelector);
@@ -78,7 +81,6 @@ function bindListSearch(
 }
 
 bindListSearch("#guide-search", "[data-guide-item]", "[data-guide-empty]", "guideText");
-bindListSearch("#release-search", "[data-release-item]", "[data-release-empty]", "releaseText");
 
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 applyDotPageLayout();

@@ -225,6 +225,19 @@ a {
   background: var(--sf-brand-hover);
 }
 
+.button .os-icon {
+  display: block;
+  width: 0.95rem;
+  height: 0.95rem;
+  flex: 0 0 auto;
+  filter: brightness(0);
+}
+
+.header-tools .button .os-icon {
+  width: 0.8rem;
+  height: 0.8rem;
+}
+
 .button-secondary {
   border-color: var(--sf-border);
   background: var(--sf-bg);
@@ -921,22 +934,6 @@ dialog p {
   .router-guides {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-}
-
-.release-entry {
-  display: flex;
-  flex-direction: column;
-  gap: 0.15rem;
-  padding: 0.9rem 1rem;
-  border: 1px solid var(--sf-border);
-  border-radius: 0.75rem;
-  background: var(--sf-card);
-  color: var(--sf-text);
-}
-
-.release-entry span {
-  color: var(--sf-text-muted);
-  font-size: 0.875rem;
 }
 
 .guide-note {
