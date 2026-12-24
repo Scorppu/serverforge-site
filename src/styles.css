@@ -158,6 +158,12 @@ a {
   flex: 0 0 auto;
 }
 
+.header-tools .button {
+  min-height: 1.85rem;
+  padding: 0.28rem 0.7rem;
+  font-size: 0.75rem;
+}
+
 .site-nav::-webkit-scrollbar {
   display: none;
 }
@@ -544,7 +550,7 @@ a {
 
 .site-footer {
   border-top: 1px solid var(--sf-border);
-  padding: 2rem 0 2.2rem;
+  padding: 1.35rem 0 1.4rem;
   background: var(--sf-bg);
   color: var(--sf-text-muted);
   font-size: 0.875rem;
@@ -585,8 +591,10 @@ a {
 }
 
 .footer-base {
-  margin-top: 1.5rem;
-  padding-top: 1rem;
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 1.1rem;
+  padding-top: 0.85rem;
   border-top: 1px solid var(--sf-border);
 }
 
@@ -869,7 +877,7 @@ dialog p {
 
 @media (min-width: 900px) {
   .footer-grid {
-    grid-template-columns: minmax(14rem, 1.4fr) repeat(3, minmax(0, 1fr));
+    grid-template-columns: minmax(10rem, 1.2fr) repeat(2, minmax(0, 1fr));
   }
 }
 
