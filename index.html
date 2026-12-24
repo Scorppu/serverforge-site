@@ -201,9 +201,32 @@
               </button>
               <a class="button button-secondary" href="#instances">See what it does</a>
             </div>
-            <p class="note" id="installer-note">
+            <p class="note" id="installer-note" hidden>
               Placeholder. No installer is served from this page.
             </p>
+            <section class="os-support" id="supported-systems" aria-labelledby="os-support-title">
+              <p class="os-support-label" id="os-support-title">Available for:</p>
+              <ul class="os-row">
+                <li class="os-item">
+                  <button type="button" class="os-card" data-open-installer aria-describedby="installer-note">
+                    <img src="/os/windows.svg" alt="" width="22" height="22" />
+                    <span>Windows</span>
+                  </button>
+                </li>
+                <li class="os-item">
+                  <button type="button" class="os-card" data-open-installer aria-describedby="installer-note">
+                    <img src="/os/macos.svg" alt="" width="22" height="22" />
+                    <span>macOS</span>
+                  </button>
+                </li>
+                <li class="os-item">
+                  <button type="button" class="os-card" data-open-installer aria-describedby="installer-note">
+                    <img src="/os/linux.svg" alt="" width="22" height="22" />
+                    <span>Linux</span>
+                  </button>
+                </li>
+              </ul>
+            </section>
           </div>
 
           <aside class="hero-side" aria-label="Interface preview">
