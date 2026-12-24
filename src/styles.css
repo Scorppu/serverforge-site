@@ -2088,7 +2088,13 @@ html.welcome-leave .welcome {
   background: var(--sf-card);
 }
 
+.plist:has(.player.is-open),
+.app-stage[data-demo="players"] .main-pane:has(.player.is-open) {
+  overflow: visible;
+}
+
 .player {
+  position: relative;
   display: flex;
   flex-wrap: nowrap;
   align-items: center;
@@ -2113,8 +2119,16 @@ html.welcome-leave .welcome {
 }
 
 .player.is-open {
-  flex-wrap: wrap;
+  z-index: 2;
   background: color-mix(in srgb, var(--sf-hover) 55%, transparent);
+}
+
+.player:first-child {
+  border-radius: 0.75rem 0.75rem 0 0;
+}
+
+.player:last-child {
+  border-radius: 0 0 0.75rem 0.75rem;
 }
 
 .player + .player {
@@ -2176,26 +2190,17 @@ img.face {
 }
 
 .menu {
-  flex: 0 0 auto;
-  width: min(12.5rem, 100%);
-  max-width: 100%;
-  margin: 0.2rem 0 0.05rem auto;
+  position: absolute;
+  top: calc(100% - 0.2rem);
+  right: 0.4rem;
+  z-index: 3;
+  width: min(12.5rem, calc(100% - 0.8rem));
+  max-width: calc(100% - 0.8rem);
   padding: 0.25rem;
   border: 1px solid var(--sf-border);
   border-radius: 1rem;
   background: var(--sf-menu);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
-}
-
-.player.is-open::after {
-  content: "";
-  flex: 1 0 100%;
-  order: 1;
-  height: 0;
-}
-
-.player.is-open .menu {
-  order: 2;
 }
 
 .menu-item {
