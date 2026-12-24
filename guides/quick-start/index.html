@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quick start — ServerForge</title>
+    <meta
+      name="description"
+      content="Get started with ServerForge: create a local Minecraft server instance, start it, and then let friends join."
+    />
+    <meta name="theme-color" content="#09090b" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+
+    <div class="topbar" id="top">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a class="wordmark" href="/">
+            <img src="/app-icon-foreground.png" alt="" width="446" height="199" />
+            ServerForge
+          </a>
+          <nav class="site-nav" aria-label="Primary">
+            <a href="/guides/" aria-current="page">Guides</a>
+            <a href="/releases/">Releases</a>
+          </nav>
+          <div class="header-tools">
+            <p class="version-tag">Version 0.1.0</p>
+            <button
+              type="button"
+              class="button button-primary"
+              data-open-installer
+              aria-describedby="installer-note"
+            >
+              Get the app
+            </button>
+          </div>
+        </div>
+      </header>
+    </div>
+
+    <main id="content" class="guide-main">
+      <div class="container">
+        <section class="guide-hero" aria-labelledby="guide-title">
+          <p class="eyebrow">Guide</p>
+          <h1 id="guide-title">Quick start</h1>
+          <p class="lede">
+            This walkthrough takes a new ServerForge user from opening the app
+            to a running local Minecraft server. After the first server is up,
+            you can follow the port forwarding guide if friends need to join
+            from outside your Wi-Fi.
+          </p>
+        </section>
+
+        <section class="guide-section" aria-labelledby="before-title">
+          <h2 id="before-title">Before you begin</h2>
+          <p>
+            ServerForge is a desktop app for creating and managing local
+            Minecraft server instances on your own machine. Version 0.1.0 is
+            early software. There is no public installer yet, so the download
+            button on this site only explains that and does not download a file.
+          </p>
+          <p>
+            You will need a computer that can run the ServerForge build you
+            have, enough disk space for a Minecraft server, and a Minecraft
+            account if you plan to join the server yourself. Check the
+            <a href="/releases/">releases page</a> for the GitHub links to
+            the future Linux, macOS, and Windows builds.
+          </p>
+        </section>
+
+        <section class="guide-section" aria-labelledby="open-title">
+          <h2 id="open-title">Open ServerForge</h2>
+          <ol class="guide-steps">
+            <li>
+              <div>
+                <strong>Launch the app.</strong>
+                Open ServerForge on the computer that will host the server.
+                The Library view lists your instances.
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Create or import an instance.</strong>
+                Choose New Instance to make a server, or Import Existing if
+                you already have server files on disk. Give the instance a
+                name you will recognize later.
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Pick the Minecraft version and loader.</strong>
+                Choose the version you want to run. If the instance uses
+                Fabric, Forge, or Quilt, select that loader as well. Vanilla
+                is fine for a first server.
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="guide-section" aria-labelledby="start-title">
+          <h2 id="start-title">Start your first server</h2>
+          <ol class="guide-steps">
+            <li>
+              <div>
+                <strong>Open the instance.</strong>
+                Select the new server in Library so you can see its live
+                console.
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Accept the Minecraft EULA.</strong>
+                A server cannot launch until the Minecraft EULA is accepted
+                for that instance.
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Start the process.</strong>
+                Use Start and watch the live console. The first launch can
+                take a while while the server downloads files and writes its
+                world.
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Confirm that it is running.</strong>
+                The instance status should show Running, and the console
+                should report that the server is listening, usually on port
+                25565. You can join from Minecraft on the same computer with
+                localhost.
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="guide-section" aria-labelledby="friends-title">
+          <h2 id="friends-title">Let friends join</h2>
+          <p>
+            Your first server is running. People on the same Wi-Fi can often
+            join with the LAN address ServerForge shows for the instance. If
+            friends are outside your network, continue with the
+            <a href="/guides/port-forwarding/#steps-title">port forwarding section</a>.
+          </p>
+        </section>
+
+        <section class="guide-section" aria-labelledby="next-title">
+          <h2 id="next-title">After the first launch</h2>
+          <p>
+            From the same instance you can stop the server, send console
+            commands, add mods or a modpack, and manage players. Keep more
+            than one instance if you want a separate world or loader, and
+            switch to the one you want to run.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">ServerForge</p>
+        </div>
+        <nav class="footer-nav" aria-label="Site">
+          <p class="footer-heading">Site</p>
+          <a href="/">Home</a>
+          <a href="/guides/">Guides</a>
+          <a href="/releases/">Releases</a>
+        </nav>
+        <nav class="footer-nav" aria-label="Guides">
+          <p class="footer-heading">Guides</p>
+          <a href="/guides/quick-start">Quick start</a>
+          <a href="/guides/port-forwarding">Port forwarding</a>
+        </nav>
+      </div>
+      <div class="container footer-base">
+        <a href="https://scorppu.ltd">Scorppu</a>
+      </div>
+    </footer>
+
+    <p class="note" id="installer-note" hidden>
+      Placeholder. No installer is served from this page.
+    </p>
+    <dialog id="installer-dialog" aria-labelledby="installer-title" aria-describedby="installer-body">
+      <div class="dialog-head">
+        <h2 id="installer-title">No public installer</h2>
+      </div>
+      <div class="dialog-body">
+        <p id="installer-body">
+          There is no public installer for ServerForge. This button does not
+          download a file or start an install.
+        </p>
+      </div>
+      <div class="dialog-foot">
+        <button type="button" class="button button-secondary" data-close-installer autofocus>
+          Close
+        </button>
+      </div>
+    </dialog>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

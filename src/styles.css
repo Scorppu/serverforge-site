@@ -225,6 +225,19 @@ a {
   background: var(--sf-brand-hover);
 }
 
+.button .os-icon {
+  display: block;
+  width: 0.95rem;
+  height: 0.95rem;
+  flex: 0 0 auto;
+  filter: brightness(0);
+}
+
+.header-tools .button .os-icon {
+  width: 0.8rem;
+  height: 0.8rem;
+}
+
 .button-secondary {
   border-color: var(--sf-border);
   background: var(--sf-bg);
@@ -700,9 +713,6 @@ dialog p {
 
 .guide-main {
   padding: 2.5rem 0 4.5rem;
-}
-
-.guide-main.textured {
   min-height: calc(100svh - var(--header-h));
 }
 

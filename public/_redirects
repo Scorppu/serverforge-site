@@ -5,4 +5,6 @@
 # to that directory so the response stays 200.
 # Keep the more specific guide route above the /guides index route.
 /guides/port-forwarding /guides/port-forwarding/ 200
+/guides/quick-start /guides/quick-start/ 200
 /guides /guides/ 200
+/releases /releases/ 200
