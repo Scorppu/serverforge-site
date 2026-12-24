@@ -4,6 +4,7 @@ import "@fontsource/inter/latin-600.css";
 import "@fontsource/inter/latin-700.css";
 import "./styles.css";
 import { bindDotField } from "./dot-field";
+import { applyDotPageLayout } from "./page-layout";
 import { bindPreviewDemos } from "./preview-demo";
 import { bindScrollType, updateScrollType } from "./scroll-type";
 import { startWelcome } from "./welcome";
@@ -80,6 +81,7 @@ bindListSearch("#guide-search", "[data-guide-item]", "[data-guide-empty]", "guid
 bindListSearch("#release-search", "[data-release-item]", "[data-release-empty]", "releaseText");
 
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+applyDotPageLayout();
 bindScrollType(prefersReducedMotion);
 startWelcome(prefersReducedMotion);
 bindPreviewDemos(prefersReducedMotion);

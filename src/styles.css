@@ -700,9 +700,6 @@ dialog p {
 
 .guide-main {
   padding: 2.5rem 0 4.5rem;
-}
-
-.guide-main.textured {
   min-height: calc(100svh - var(--header-h));
 }
 
