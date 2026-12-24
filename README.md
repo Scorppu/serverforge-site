@@ -19,7 +19,7 @@ npm run preview
 
 `npm run preview` serves the `out/` build locally.
 
-The guides index is a static page at `/guides/`. The port-forwarding guide is a static page at `/guides/port-forwarding`. A production build writes `out/guides/index.html` and `out/guides/port-forwarding/index.html`. `public/_redirects` proxies `/guides` and `/guides/port-forwarding` to those directories with status 200, so a direct load or refresh stays on the app URL. Do not rewrite those paths to a `.html` file: Cloudflare Pages canonicalizes `.html` URLs back to the extensionless path and can loop.
+The guides index is a static page at `/guides/`. The quick start guide is a static page at `/guides/quick-start`. The port-forwarding guide is a static page at `/guides/port-forwarding`. The releases list is a static page at `/releases/`. A production build writes `out/guides/index.html`, `out/guides/quick-start/index.html`, `out/guides/port-forwarding/index.html`, and `out/releases/index.html`. `public/_redirects` proxies `/guides`, `/guides/quick-start`, `/guides/port-forwarding`, and `/releases` to those directories with status 200, so a direct load or refresh stays on the app URL. Do not rewrite those paths to a `.html` file: Cloudflare Pages canonicalizes `.html` URLs back to the extensionless path and can loop.
 
 ## Cloudflare Pages
 

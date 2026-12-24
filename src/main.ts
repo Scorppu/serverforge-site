@@ -46,28 +46,38 @@ dialog?.addEventListener("close", () => {
   opener?.focus();
 });
 
-const guideSearch = document.querySelector<HTMLInputElement>("#guide-search");
-const guideItems = document.querySelectorAll<HTMLElement>("[data-guide-item]");
-const guideEmpty = document.querySelector<HTMLElement>("[data-guide-empty]");
+function bindListSearch(
+  inputSelector: string,
+  itemSelector: string,
+  emptySelector: string,
+  textKey: "guideText" | "releaseText",
+): void {
+  const search = document.querySelector<HTMLInputElement>(inputSelector);
+  const items = document.querySelectorAll<HTMLElement>(itemSelector);
+  const empty = document.querySelector<HTMLElement>(emptySelector);
+  if (!search) return;
 
-function filterGuides(): void {
-  if (!guideSearch) return;
-  const query = guideSearch.value.trim().toLowerCase();
-  let visible = 0;
-  guideItems.forEach((item) => {
-    const haystack = (item.dataset.guideText ?? item.textContent ?? "").toLowerCase();
-    const match = query.length === 0 || haystack.includes(query);
-    item.hidden = !match;
-    if (match) visible += 1;
+  const filter = (): void => {
+    const query = search.value.trim().toLowerCase();
+    let visible = 0;
+    items.forEach((item) => {
+      const haystack = (item.dataset[textKey] ?? item.textContent ?? "").toLowerCase();
+      const match = query.length === 0 || haystack.includes(query);
+      item.hidden = !match;
+      if (match) visible += 1;
+    });
+    if (empty) empty.hidden = visible !== 0;
+  };
+
+  search.addEventListener("input", filter);
+  search.form?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    filter();
   });
-  if (guideEmpty) guideEmpty.hidden = visible !== 0;
 }
 
-guideSearch?.addEventListener("input", filterGuides);
-guideSearch?.form?.addEventListener("submit", (event) => {
-  event.preventDefault();
-  filterGuides();
-});
+bindListSearch("#guide-search", "[data-guide-item]", "[data-guide-empty]", "guideText");
+bindListSearch("#release-search", "[data-release-item]", "[data-release-empty]", "releaseText");
 
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 bindScrollType(prefersReducedMotion);

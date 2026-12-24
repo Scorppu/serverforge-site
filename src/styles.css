@@ -926,6 +926,22 @@ dialog p {
   }
 }
 
+.release-entry {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--sf-border);
+  border-radius: 0.75rem;
+  background: var(--sf-card);
+  color: var(--sf-text);
+}
+
+.release-entry span {
+  color: var(--sf-text-muted);
+  font-size: 0.875rem;
+}
+
 .guide-note {
   margin-top: 1rem;
   padding: 1rem 1.1rem;

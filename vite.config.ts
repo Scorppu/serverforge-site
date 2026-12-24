@@ -11,8 +11,16 @@ function serveDirectoryIndexWithoutTrailingSlash(): Plugin {
       req.url = `/guides/port-forwarding/${query}`;
       return;
     }
+    if (path === "/guides/quick-start") {
+      req.url = `/guides/quick-start/${query}`;
+      return;
+    }
     if (path === "/guides") {
       req.url = `/guides/${query}`;
+      return;
+    }
+    if (path === "/releases") {
+      req.url = `/releases/${query}`;
     }
   };
 
@@ -43,7 +51,9 @@ export default defineConfig({
       input: {
         main: "index.html",
         guides: "guides/index.html",
+        quickStart: "guides/quick-start/index.html",
         portForwarding: "guides/port-forwarding/index.html",
+        releases: "releases/index.html",
       },
     },
   },

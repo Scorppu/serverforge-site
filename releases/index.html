@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Releases — ServerForge</title>
+    <meta
+      name="description"
+      content="ServerForge software releases for Linux, macOS, and Windows. Search the list by operating system or version."
+    />
+    <meta name="theme-color" content="#09090b" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+
+    <div class="topbar" id="top">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a class="wordmark" href="/">
+            <img src="/app-icon-foreground.png" alt="" width="446" height="199" />
+            ServerForge
+          </a>
+          <nav class="site-nav" aria-label="Primary">
+            <a href="/">Home</a>
+            <a href="/guides/">Guides</a>
+            <a href="/releases/" aria-current="page">Releases</a>
+          </nav>
+          <div class="header-tools">
+            <p class="version-tag">Version 0.1.0</p>
+            <button
+              type="button"
+              class="button button-primary"
+              data-open-installer
+              aria-describedby="installer-note"
+            >
+              Get the app
+            </button>
+          </div>
+        </div>
+      </header>
+    </div>
+
+    <main id="content" class="guide-main">
+      <div class="container">
+        <section class="guide-hero" aria-labelledby="releases-title">
+          <p class="eyebrow">Releases</p>
+          <h1 id="releases-title">Software releases</h1>
+          <p class="lede">
+            Every ServerForge release is listed here. Version 0.1.0 is early
+            software, and there is no public installer yet. The entries below
+            reserve a place for Linux, macOS, and Windows until a build is
+            published.
+          </p>
+        </section>
+
+        <section class="guide-section" aria-labelledby="release-list-title">
+          <h2 id="release-list-title">All releases</h2>
+          <form class="guide-search" role="search" data-release-search>
+            <label for="release-search">Search releases</label>
+            <input
+              id="release-search"
+              type="search"
+              name="q"
+              placeholder="Search by operating system or version"
+              autocomplete="off"
+            />
+          </form>
+          <ul class="guide-links" data-release-list>
+            <li
+              data-release-item
+              data-release-text="Linux 0.1.0 ServerForge desktop app free operating system no public installer unpublished"
+            >
+              <div class="release-entry">
+                <strong>Linux</strong>
+                <span>Version 0.1.0 · No public release yet</span>
+                <span>Reserved for the Linux desktop build. Nothing is available to download.</span>
+              </div>
+            </li>
+            <li
+              data-release-item
+              data-release-text="macOS Mac OS X 0.1.0 ServerForge desktop app free operating system no public installer unpublished"
+            >
+              <div class="release-entry">
+                <strong>macOS</strong>
+                <span>Version 0.1.0 · No public release yet</span>
+                <span>Reserved for the macOS desktop build. Nothing is available to download.</span>
+              </div>
+            </li>
+            <li
+              data-release-item
+              data-release-text="Windows 0.1.0 ServerForge desktop app free operating system no public installer unpublished"
+            >
+              <div class="release-entry">
+                <strong>Windows</strong>
+                <span>Version 0.1.0 · No public release yet</span>
+                <span>Reserved for the Windows desktop build. Nothing is available to download.</span>
+              </div>
+            </li>
+          </ul>
+          <p class="guide-empty" data-release-empty hidden>No releases match that search.</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">ServerForge</p>
+        </div>
+        <nav class="footer-nav" aria-label="Site">
+          <p class="footer-heading">Site</p>
+          <a href="/">Home</a>
+          <a href="/guides/">Guides</a>
+          <a href="/releases/">Releases</a>
+        </nav>
+        <nav class="footer-nav" aria-label="Guides">
+          <p class="footer-heading">Guides</p>
+          <a href="/guides/quick-start">Quick start</a>
+          <a href="/guides/port-forwarding">Port forwarding</a>
+        </nav>
+      </div>
+      <div class="container footer-base">
+        <a href="https://scorppu.ltd">Scorppu</a>
+      </div>
+    </footer>
+
+    <p class="note" id="installer-note" hidden>
+      Placeholder. No installer is served from this page.
+    </p>
+    <dialog id="installer-dialog" aria-labelledby="installer-title" aria-describedby="installer-body">
+      <div class="dialog-head">
+        <h2 id="installer-title">No public installer</h2>
+      </div>
+      <div class="dialog-body">
+        <p id="installer-body">
+          There is no public installer for ServerForge. This button does not
+          download a file or start an install.
+        </p>
+      </div>
+      <div class="dialog-foot">
+        <button type="button" class="button button-secondary" data-close-installer autofocus>
+          Close
+        </button>
+      </div>
+    </dialog>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
